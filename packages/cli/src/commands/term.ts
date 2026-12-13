@@ -33,6 +33,7 @@ dz      .   .:'¸'     .        .   $$$$'     .        .       `¸$$$$y.     `$$
 
 import yargs from "yargs"
 import * as net from "net"
+import { DEFAULT_TELNET_PORT, resolveTelnetPort } from "../lib/defaults"
 
 function restoreStdin(): void {
     if (process.stdin.isTTY && process.stdin.setRawMode) {
@@ -53,14 +54,14 @@ export function builder(yargs: yargs.Argv) {
         })
         .option("port", {
             type: "number",
-            default: 23,
-            describe: "Port to connect to."
+            default: resolveTelnetPort(),
+            describe: `Port to connect to (default: ${DEFAULT_TELNET_PORT}, or IQ_PORT).`
         })
 }
 
 export function handler(argv: yargs.Arguments) {
     const host = (argv.host as string) || "localhost"
-    const port = (argv.port as number) || 23
+    const port = resolveTelnetPort(argv.port as number | undefined)
 
     const socket = net.createConnection(port, host, () => {
         if (process.stderr.isTTY) {

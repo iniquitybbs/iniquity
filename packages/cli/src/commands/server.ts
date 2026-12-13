@@ -40,6 +40,7 @@ import { exec } from "child_process"
 import { TelnetServer } from "../lib/telnet"
 import { startApiServer } from "../lib/api-server"
 import { attachWebSocketServer } from "../lib/ws-bbs-server"
+import { DEFAULT_TELNET_PORT, resolveApiPort, resolveTelnetPort } from "../lib/defaults"
 
 import copyfiles from "copyfiles"
 import * as dotenv from "dotenv"
@@ -59,8 +60,8 @@ export class Server implements yargs.CommandModule {
         return yargs
             .options("port", {
                 type: "number",
-                default: 23,
-                describe: "Port to listen on for Telnet connections."
+                default: resolveTelnetPort(),
+                describe: `Port to listen on for Telnet connections (default: ${DEFAULT_TELNET_PORT}, or IQ_PORT).`
             })
             .options("program", {
                 type: "string",
@@ -130,7 +131,7 @@ export class Server implements yargs.CommandModule {
         const action = (argv.action ?? argv.start) as string | undefined
         switch (action) {
             case "start": {
-                const port = (argv.port as number) || 23
+                const port = resolveTelnetPort(argv.port as number | undefined)
                 const programPath = (argv.program as string) || "./iniquity.ts"
 
                 // Resolve path to the BBS program
@@ -153,12 +154,7 @@ export class Server implements yargs.CommandModule {
                     process.exit(1)
                 }
 
-                const apiPort = (() => {
-                    const raw = process.env.IQ_API_PORT
-                    if (raw === undefined || raw === "") return 8383
-                    const n = parseInt(raw, 10)
-                    return Number.isFinite(n) ? n : 8383
-                })()
+                const apiPort = resolveApiPort()
                 const bbsRoot = path.dirname(resolvedPath)
                 const httpServer = startApiServer({ port: apiPort, bbsRoot })
                 console.log("[iniquity] AI API base URL: http://localhost:" + apiPort)

@@ -40,7 +40,7 @@ iq server start --watch
 iq term
 
 # Or connect with SyncTerm
-# telnet://localhost:2023
+# telnet://localhost:2323
 ```
 
 ---
@@ -105,11 +105,17 @@ Initialize a new BBS project in the current directory.
 iq init
 ```
 
-**Creates:**
-- `.iniquity/` directory with Node.js environment
-- `iniquity.ts` starter file
+**Creates (from `@iniquitybbs/templates`):**
+- `iniquity.ts` starter BBS program
+- `package.json` and related project files
 - `assets/` directory for ANSI artwork
-- `.nvmrc` for Node version management
+- `.nvmrc` / `.vscode` settings when present in the template
+
+```bash
+iq init --template eternity
+iq init --template euphoria
+iq init --skip-install   # scaffold only; skip npm install
+```
 
 ### `iq server start`
 
@@ -120,13 +126,13 @@ iq server start [options]
 ```
 
 **Options:**
-- `--port <number>` - Telnet port (default: 23)
+- `--port <number>` - Telnet port (default: 2323, or `IQ_PORT`)
 - `--program <file>` - BBS program to run (default: iniquity.ts)
 - `--watch` - Auto-reload on file changes (see Development Workflow)
 - `--install` - Install BBS app dependencies before start
 
 **Servers started:**
-- **Telnet** – BBS connections on `--port` (default 23).
+- **Telnet** – BBS connections on `--port` (default 2323; override with `--port` or `IQ_PORT`).
 - **HTTP API** – Listens on port **8383** (override with `IQ_API_PORT`). Provides `POST /api/v1/ai` for AI (Ollama) and `GET /api/v1/health`. Set `INIQ_AI_URL` in your BBS if the API is elsewhere.
 
 **Optional for AI chat:**
@@ -156,7 +162,7 @@ Built-in terminal client for connecting to localhost.
 iq term
 ```
 
-Connects to `localhost:2023` for quick testing without external terminal emulators.
+Connects to `localhost:2323` for quick testing without external terminal emulators.
 
 ---
 
@@ -215,7 +221,7 @@ iq server start --watch
 iq term
 
 # Or use SyncTerm/NetRunner
-# telnet://localhost:2023
+# telnet://localhost:2323
 ```
 
 **5. Make changes:**
@@ -235,7 +241,7 @@ Multi-node telnet server managing connections and sessions.
 import { TelnetServer } from "@iniquitybbs/cli"
 
 const server = new TelnetServer({
-    port: 2023,
+    port: 2323,
     programPath: './iniquity.ts'
 })
 

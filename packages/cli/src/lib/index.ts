@@ -27,3 +27,4 @@ dz      .   .:'¸'     .        .   $$$$'     .        .       `¸$$$$y.     `$$
 export { Session, SessionInfo, WriteOptions, InputMode } from "./session"
 export { TelnetServer, TelnetServerOptions } from "./telnet"
 export { executeProgram, executeCode } from "./executor"
+export { DEFAULT_TELNET_PORT, DEFAULT_API_PORT, resolveTelnetPort, resolveApiPort } from "./defaults"

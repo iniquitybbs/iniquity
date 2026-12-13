@@ -40,7 +40,7 @@ While you are developing, you can use the `--watch` flag to automatically restar
 iq server --watch
 ```
 
-Connect with SyncTERM or any telnet client to `localhost` on port **23** (default).
+Connect with SyncTERM or any telnet client to `localhost` on port **2323** (default). Use `--port 23` (or `IQ_PORT=23`) if you need the traditional telnet port and have permission to bind it.
 
 ## Getting started guide
 
@@ -168,7 +168,7 @@ iq init
 iq server start
 ```
 
-Connect with SyncTERM or `iq term` to `localhost:23`.
+Connect with SyncTERM or `iq term` to `localhost:2323`.
 
 ## Discord
 

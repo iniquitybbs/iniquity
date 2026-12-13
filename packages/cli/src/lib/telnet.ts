@@ -31,6 +31,7 @@ import { executeProgram } from "./executor"
 import * as path from "path"
 import { createSocketFromWebSocket } from "./ws-socket-adapter"
 import type { WebSocket } from "ws"
+import { DEFAULT_TELNET_PORT } from "./defaults"
 
 export interface TelnetServerOptions {
     port?: number
@@ -56,7 +57,7 @@ export class TelnetServer {
 
     constructor(options: TelnetServerOptions = {}) {
         this.options = {
-            port: options.port || 23,
+            port: options.port || DEFAULT_TELNET_PORT,
             host: options.host || "0.0.0.0",
             programPath: options.programPath || path.join(process.cwd(), "iniquity.ts")
         }
@@ -139,7 +140,12 @@ export class TelnetServer {
 
                 // Deliver snacks to sessions by target
                 events.on("snack:push", (event) => {
-                    const data = event.data as { message: string; corner: string; durationMs: number; target?: "current" | "broadcast" | { node: number } | { user: string } }
+                    const data = event.data as {
+                        message: string
+                        corner: string
+                        durationMs: number
+                        target?: "current" | "broadcast" | { node: number } | { user: string }
+                    }
                     if (!data?.message) return
                     const payload = { message: data.message, corner: data.corner ?? "bottom-right", durationMs: data.durationMs ?? 3000 }
                     const target = data.target ?? "broadcast"

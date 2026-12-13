@@ -4,6 +4,7 @@ This is the re-imagining of the iconic Iniquity Bulletin Board Software.
 
 ![Alt text](https://github.com/iniquitybbs/iniquity/raw/master/packages/core/src/assets/5m-iniquity3a.png?raw=true "Iniquity 3")
 
+[![CI](https://github.com/iniquitybbs/iniquity/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/iniquitybbs/iniquity/actions/workflows/ci.yml)
 [![Release](https://github.com/iniquitybbs/iniquity/actions/workflows/release.yml/badge.svg?branch=master)](https://github.com/iniquitybbs/iniquity/actions/workflows/release.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=iniquitybbs_iniquity&metric=alert_status)](https://sonarcloud.io/dashboard?id=iniquitybbs_iniquity)
 [![lerna](https://img.shields.io/badge/maintained%20with-lerna-cc00ff.svg)](https://lerna.js.org/)
@@ -40,7 +41,7 @@ While you are developing, you can use the `--watch` flag to automatically restar
 iq server --watch
 ```
 
-Connect with SyncTERM or any telnet client to `localhost` on port **23** (default).
+Connect with SyncTERM or any telnet client to `localhost` on port **2323** (default). Use `--port 23` (or `IQ_PORT=23`) if you need the traditional telnet port and have permission to bind it.
 
 ## Getting started guide
 
@@ -168,7 +169,7 @@ iq init
 iq server start
 ```
 
-Connect with SyncTERM or `iq term` to `localhost:23`.
+Connect with SyncTERM or `iq term` to `localhost:2323`.
 
 ## Discord
 
