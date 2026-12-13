@@ -2,7 +2,7 @@
 
 This is where we can put all the old Iniquity stuff. Literally anything we can find about older versions of Iniquity, or even other BBS software.
 
-![Alt text](https://github.com/iniquitybbs/iniquity/raw/master/packages/core/src/assets/5m-iniquity3a.png?raw=true "Iniquity 3")
+![Alt text](https://github.com/iniquitybbs/iniquity/raw/master/assets/5m-iniquity3a.png?raw=true "Iniquity 3")
 
 ## Synposis
 
