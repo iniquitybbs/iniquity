@@ -21,7 +21,7 @@ Only trigger once then auto-unsubscribe
 
 #### Defined in
 
-[core/src/events.ts:56](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/events.ts#L56)
+[packages/core/src/events.ts:56](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/events.ts#L56)
 
 ___
 
@@ -33,4 +33,4 @@ Priority (higher = called first)
 
 #### Defined in
 
-[core/src/events.ts:58](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/events.ts#L58)
+[packages/core/src/events.ts:58](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/events.ts#L58)

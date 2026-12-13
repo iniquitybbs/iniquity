@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:57](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L57)
+[packages/cli/src/lib/telnet.ts:59](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/telnet.ts#L59)
 
 ## Methods
 
@@ -48,7 +48,7 @@ Get all active sessions
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:75](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L75)
+[packages/cli/src/lib/telnet.ts:77](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/telnet.ts#L77)
 
 ___
 
@@ -71,7 +71,7 @@ Get server info in BBS API format
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:94](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L94)
+[packages/cli/src/lib/telnet.ts:96](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/telnet.ts#L96)
 
 ___
 
@@ -87,7 +87,7 @@ Get the number of active connections
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:68](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L68)
+[packages/cli/src/lib/telnet.ts:70](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/telnet.ts#L70)
 
 ___
 
@@ -110,7 +110,7 @@ Get server info
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:82](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L82)
+[packages/cli/src/lib/telnet.ts:84](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/telnet.ts#L84)
 
 ___
 
@@ -134,7 +134,7 @@ Call this from the HTTP server's WebSocket upgrade handler so web/desktop client
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:247](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L247)
+[packages/cli/src/lib/telnet.ts:255](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/telnet.ts#L255)
 
 ___
 
@@ -150,7 +150,7 @@ Start the Telnet server
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:121](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L121)
+[packages/cli/src/lib/telnet.ts:123](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/telnet.ts#L123)
 
 ___
 
@@ -166,4 +166,4 @@ Stop the Telnet server
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:165](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L165)
+[packages/cli/src/lib/telnet.ts:173](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/telnet.ts#L173)

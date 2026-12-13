@@ -31,6 +31,11 @@ const init: yargs.CommandModule = new Init()
 
 - [default](Init.md#default)
 
+### Functions
+
+- [copyTemplate](Init.md#copytemplate)
+- [resolveTemplateDir](Init.md#resolvetemplatedir)
+
 ## Variables
 
 ### default
@@ -39,4 +44,50 @@ const init: yargs.CommandModule = new Init()
 
 #### Defined in
 
-[cli/src/commands/init.ts:107](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/commands/init.ts#L107)
+[packages/cli/src/commands/init.ts:186](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/init.ts#L186)
+
+## Functions
+
+### copyTemplate
+
+▸ **copyTemplate**(`srcDir`, `destDir`): `void`
+
+Recursively copy a template into the destination directory.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `srcDir` | `string` |
+| `destDir` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[packages/cli/src/commands/init.ts:95](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/init.ts#L95)
+
+___
+
+### resolveTemplateDir
+
+▸ **resolveTemplateDir**(`templateName`): `string`
+
+Resolve a template directory from the published @iniquitybbs/templates package
+or from the monorepo layout when developing locally.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `templateName` | `string` |
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[packages/cli/src/commands/init.ts:55](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/init.ts#L55)

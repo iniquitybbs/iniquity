@@ -6,6 +6,9 @@
     "homepage": "http://iniquitybbs.com",
     "license": "MIT",
     "private": false,
+    "engines": {
+        "node": ">=22"
+    },
     "publishConfig": {
         "access": "public"
     },
@@ -25,7 +28,7 @@
         "url": "https://github.com/iniquitybbs/iniquity/issues"
     },
     "devDependencies": {
-        "@types/node": "^18.18.4",
+        "@types/node": "^25.3.5",
         "typescript": "^4.9.3"
     },
     "main": "dist/src/index.js",

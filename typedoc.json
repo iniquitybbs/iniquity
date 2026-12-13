@@ -4,7 +4,15 @@
     "name": "Iniquity",
     "hideBreadcrumbs": true,
     "defaultCategory": "Classes",
-    "exclude": ["**/node_modules/**", ".vscode", ".github", "**/dist/**", "**/rollup.config.ts"],
+    "exclude": [
+        "**/node_modules/**",
+        ".vscode",
+        ".github",
+        "**/dist/**",
+        "**/rollup.config.ts",
+        "**/test/**",
+        "**/*.test.ts"
+    ],
     "excludeProtected": true,
     "excludePrivate": true,
     "externalPattern": "app.ts",

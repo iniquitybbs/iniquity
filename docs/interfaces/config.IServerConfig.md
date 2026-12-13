@@ -28,7 +28,7 @@ Server configuration
 
 #### Defined in
 
-[core/src/config.ts:43](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L43)
+[packages/core/src/config.ts:43](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L43)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[core/src/config.ts:36](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L36)
+[packages/core/src/config.ts:36](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L36)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[core/src/config.ts:41](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L41)
+[packages/core/src/config.ts:41](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L41)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[core/src/config.ts:40](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L40)
+[packages/core/src/config.ts:40](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L40)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[core/src/config.ts:35](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L35)
+[packages/core/src/config.ts:35](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L35)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[core/src/config.ts:42](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L42)
+[packages/core/src/config.ts:42](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L42)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[core/src/config.ts:44](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L44)
+[packages/core/src/config.ts:44](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L44)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[core/src/config.ts:45](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L45)
+[packages/core/src/config.ts:45](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L45)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[core/src/config.ts:38](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L38)
+[packages/core/src/config.ts:38](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L38)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[core/src/config.ts:37](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L37)
+[packages/core/src/config.ts:37](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L37)
 
 ___
 
@@ -128,4 +128,4 @@ ___
 
 #### Defined in
 
-[core/src/config.ts:39](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/config.ts#L39)
+[packages/core/src/config.ts:39](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L39)

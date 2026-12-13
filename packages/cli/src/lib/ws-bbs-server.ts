@@ -28,12 +28,7 @@ import * as http from "http"
 import { URL } from "url"
 import { WebSocketServer, type WebSocket, type RawData } from "ws"
 import type { TelnetServer } from "./telnet"
-import {
-    DEFAULT_WS_MAX_PAYLOAD,
-    isOriginAllowed,
-    resolveWsAllowedOrigins,
-    timingSafeEqualString
-} from "./security"
+import { DEFAULT_WS_MAX_PAYLOAD, isOriginAllowed, resolveWsAllowedOrigins, timingSafeEqualString } from "./security"
 
 const WS_PATH = "/ws"
 const AUTH_TIMEOUT_MS = 10_000
@@ -92,16 +87,9 @@ function tokenMatches(presented: string | null, expected: string): boolean {
  * When a client connects to path /ws, a BBS session is created via the TelnetServer.
  * Call after TelnetServer.start() so snack:push and server info are already registered.
  */
-export function attachWebSocketServer(
-    httpServer: http.Server,
-    telnetServer: TelnetServer,
-    options: WsBbsServerOptions = {}
-): WebSocketServer {
+export function attachWebSocketServer(httpServer: http.Server, telnetServer: TelnetServer, options: WsBbsServerOptions = {}): WebSocketServer {
     const allowedOrigins = options.allowedOrigins ?? resolveWsAllowedOrigins(process.env.IQ_WS_ORIGINS)
-    const configuredToken =
-        options.token !== undefined
-            ? options.token
-            : process.env.IQ_WS_TOKEN?.trim() || process.env.IQ_API_TOKEN?.trim() || null
+    const configuredToken = options.token !== undefined ? options.token : process.env.IQ_WS_TOKEN?.trim() || process.env.IQ_API_TOKEN?.trim() || null
     const maxPayload = options.maxPayload ?? DEFAULT_WS_MAX_PAYLOAD
 
     const wss = new WebSocketServer({ noServer: true, maxPayload })

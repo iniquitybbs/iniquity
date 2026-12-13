@@ -23,7 +23,7 @@ User access levels
 
 #### Defined in
 
-[core/src/user.ts:41](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/user.ts#L41)
+[packages/core/src/user.ts:41](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L41)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[core/src/user.ts:36](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/user.ts#L36)
+[packages/core/src/user.ts:36](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L36)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[core/src/user.ts:39](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/user.ts#L39)
+[packages/core/src/user.ts:39](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L39)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[core/src/user.ts:37](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/user.ts#L37)
+[packages/core/src/user.ts:37](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L37)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[core/src/user.ts:38](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/user.ts#L38)
+[packages/core/src/user.ts:38](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L38)
 
 ___
 
@@ -73,4 +73,4 @@ ___
 
 #### Defined in
 
-[core/src/user.ts:40](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/user.ts#L40)
+[packages/core/src/user.ts:40](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L40)

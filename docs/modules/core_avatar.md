@@ -45,4 +45,4 @@ Avatar dimension constants
 
 #### Defined in
 
-[core/src/avatar.ts:41](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/avatar.ts#L41)
+[packages/core/src/avatar.ts:41](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L41)

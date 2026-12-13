@@ -5,6 +5,9 @@
     "author": "ispyhumanfly <ispyhumanfly@gmail.com>",
     "homepage": "http://iniquitybbs.com",
     "license": "MIT",
+    "engines": {
+        "node": ">=22"
+    },
     "publishConfig": {
         "access": "public"
     },
@@ -29,7 +32,7 @@
         "@types/hjson": "^2.4.3",
         "@types/koa": "^2.15.0",
         "@types/koa-bodyparser": "^4.3.12",
-        "@types/node": "^18.18.4",
+        "@types/node": "^25.3.5",
         "@types/ws": "^8.5.10",
         "@types/yargs": "17.0.10",
         "cpy-cli": "^4.1.0",
@@ -44,6 +47,7 @@
     },
     "dependencies": {
         "@iniquitybbs/core": "^3.0.86",
+        "@iniquitybbs/templates": "^3.0.86",
         "app-root-path": "^3.0.0",
         "copyfiles": "^2.4.1",
         "dotenv": "^16.0.0",

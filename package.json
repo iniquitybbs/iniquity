@@ -5,12 +5,19 @@
   "workspaces": [
     "packages/*"
   ],
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "npx lerna run build && npx typedoc --theme default ./packages",
+    "docs": "npx typedoc --theme default ./packages",
     "desktop": "cd packages/desktop && npm run build && npm run start",
     "start": "node_modules/.bin/concurrently --prefix \"[{name} {time}]\" -t \"HH:mm:ss\" -c \"bgGreen.bold,bgCyan.bold,bgMagenta.bold,bgBlue.bold,bgYellow.bold\" --kill-others-on-fail -n cli \"docker compose up --build\"",
     "test": "npm run test -w @iniquitybbs/core && npm run test -w @iniquitybbs/cli",
-    "lint": "npx prettier --write \"packages/**/*.{ts,tsx}\" && npx eslint \"packages/**/*.{ts,tsx}\" --fix"
+    "lint": "npx prettier --write \"packages/**/*.{ts,tsx}\" && npx eslint \"packages/**/*.{ts,tsx}\" --fix",
+    "lint:check": "npx prettier --check \"packages/cli/src/**/*.{ts,tsx}\"",
+    "lint:eslint": "npx eslint \"packages/cli/src/**/*.{ts,tsx}\"",
+    "smoke": "bash scripts/smoke-test.sh"
   },
   "repository": {
     "type": "git",

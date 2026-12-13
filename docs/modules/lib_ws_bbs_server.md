@@ -8,6 +8,10 @@ Attach WebSocket endpoint to HTTP server and run BBS sessions over WS
 
 ## Table of contents
 
+### Interfaces
+
+- [WsBbsServerOptions](../interfaces/lib_ws_bbs_server.WsBbsServerOptions.md)
+
 ### Functions
 
 - [attachWebSocketServer](lib_ws_bbs_server.md#attachwebsocketserver)
@@ -16,7 +20,7 @@ Attach WebSocket endpoint to HTTP server and run BBS sessions over WS
 
 ### attachWebSocketServer
 
-▸ **attachWebSocketServer**(`httpServer`, `telnetServer`): `void`
+▸ **attachWebSocketServer**(`httpServer`, `telnetServer`, `options?`): `WebSocketServer`
 
 Attach a WebSocket server to the existing HTTP server.
 When a client connects to path /ws, a BBS session is created via the TelnetServer.
@@ -28,11 +32,12 @@ Call after TelnetServer.start() so snack:push and server info are already regist
 | :------ | :------ |
 | `httpServer` | `Server`<typeof `IncomingMessage`, typeof `ServerResponse`\> |
 | `telnetServer` | [`TelnetServer`](../classes/lib_telnet.TelnetServer.md) |
+| `options` | [`WsBbsServerOptions`](../interfaces/lib_ws_bbs_server.WsBbsServerOptions.md) |
 
 #### Returns
 
-`void`
+`WebSocketServer`
 
 #### Defined in
 
-[cli/src/lib/ws-bbs-server.ts:38](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/ws-bbs-server.ts#L38)
+[packages/cli/src/lib/ws-bbs-server.ts:90](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/ws-bbs-server.ts#L90)

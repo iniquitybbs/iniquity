@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[cli/src/lib/session.ts:37](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/session.ts#L37)
+[packages/cli/src/lib/session.ts:47](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L47)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[cli/src/lib/session.ts:34](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/session.ts#L34)
+[packages/cli/src/lib/session.ts:44](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L44)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[cli/src/lib/session.ts:36](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/session.ts#L36)
+[packages/cli/src/lib/session.ts:46](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L46)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[cli/src/lib/session.ts:33](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/session.ts#L33)
+[packages/cli/src/lib/session.ts:43](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L43)
 
 ___
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-[cli/src/lib/session.ts:35](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/session.ts#L35)
+[packages/cli/src/lib/session.ts:45](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L45)

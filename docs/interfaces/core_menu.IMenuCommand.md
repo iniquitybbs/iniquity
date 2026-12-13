@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[core/src/menu.ts:38](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/menu.ts#L38)
+[packages/core/src/menu.ts:38](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/menu.ts#L38)

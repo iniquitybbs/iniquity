@@ -34,4 +34,4 @@ Get the currently active TelnetServer instance
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:47](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L47)
+[packages/cli/src/lib/telnet.ts:49](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/telnet.ts#L49)

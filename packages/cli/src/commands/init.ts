@@ -38,8 +38,81 @@ import yargs from "yargs"
 import path from "path"
 import fs from "fs"
 import { exec } from "child_process"
-import copyfiles from "copyfiles"
-import { cwd } from "process"
+import { promisify } from "node:util"
+
+const execAsync = promisify(exec)
+
+const TEMPLATE_CHOICES = ["eternity", "euphoria"] as const
+type TemplateName = typeof TEMPLATE_CHOICES[number]
+
+const SKIP_COPY_NAMES = new Set(["node_modules", ".git"])
+
+/**
+ * Resolve a template directory from the published @iniquitybbs/templates package
+ * or from the monorepo layout when developing locally.
+ * @param templateName
+ */
+export function resolveTemplateDir(templateName: string): string {
+    const candidates: string[] = []
+
+    try {
+        const pkgJson = require.resolve("@iniquitybbs/templates/package.json")
+        candidates.push(path.join(path.dirname(pkgJson), "src", templateName))
+    } catch {
+        // Package may be unavailable outside a normal install; try monorepo paths next.
+    }
+
+    // Built CLI: packages/cli/dist/src/commands -> packages/templates/src/<name>
+    // Source / tsx: packages/cli/src/commands -> packages/templates/src/<name>
+    candidates.push(
+        path.resolve(__dirname, "..", "..", "..", "..", "templates", "src", templateName),
+        path.resolve(__dirname, "..", "..", "..", "templates", "src", templateName)
+    )
+
+    for (const candidate of candidates)
+        if (fs.existsSync(path.join(candidate, "iniquity.ts")) || fs.existsSync(path.join(candidate, "package.json"))) return candidate
+
+    throw new Error(
+        `Could not find Iniquity template "${templateName}". Tried:\n` +
+            candidates.map((c) => `  - ${c}`).join("\n") +
+            `\nEnsure @iniquitybbs/templates is installed (it is a dependency of @iniquitybbs/cli).`
+    )
+}
+
+/**
+ *
+ * @param src
+ */
+function shouldCopy(src: string): boolean {
+    return !SKIP_COPY_NAMES.has(path.basename(src))
+}
+
+/**
+ * Recursively copy a template into the destination directory.
+ * @param srcDir
+ * @param destDir
+ */
+export function copyTemplate(srcDir: string, destDir: string): void {
+    if (!fs.existsSync(srcDir)) throw new Error(`Template source does not exist: ${srcDir}`)
+
+    fs.mkdirSync(destDir, { recursive: true })
+    fs.cpSync(srcDir, destDir, {
+        recursive: true,
+        force: true,
+        filter: shouldCopy
+    })
+}
+
+/**
+ *
+ * @param destDir
+ * @param templateName
+ */
+function assertScaffolded(destDir: string, templateName: string): void {
+    const marker = path.join(destDir, "iniquity.ts")
+    if (!fs.existsSync(marker))
+        throw new Error(`Scaffolding failed for template "${templateName}": expected ${marker} after copy, but it was not created.`)
+}
 
 /**
  * Iniquity CLI
@@ -61,7 +134,7 @@ export class Init implements yargs.CommandModule {
             .options("template", {
                 type: "string",
                 default: "eternity",
-                choices: ["eternity", "euphoria"],
+                choices: [...TEMPLATE_CHOICES],
                 describe: "Specify a template to use when constructing your new iniquity bbs.",
                 demandOption: false
             })
@@ -72,34 +145,40 @@ export class Init implements yargs.CommandModule {
                 describe: "Specify a theme to use when constructing your new iniquity bbs.",
                 demandOption: false
             })
+            .options("skip-install", {
+                type: "boolean",
+                default: false,
+                describe: "Skip running npm install after scaffolding the template.",
+                demandOption: false
+            })
             .pkgConf("iniquity", path.join(__dirname))
     }
-    public handler(argv: yargs.Arguments) {
-        if (!argv.help || !argv.version) {
-            if (argv.template === "eternity") {
-                copyfiles([path.join(__dirname, "../../../../templates/src/eternity/*"), "."], { up: true, all: true }, (err) => {})
-                copyfiles([path.join(__dirname, "../../../../templates/src/eternity/.vscode/*"), ".vscode"], { up: true, all: true }, (err) => {})
-                copyfiles([path.join(__dirname, "../../../../templates/src/eternity/assets/*"), "assets"], { up: true, all: true }, (err) => {})
+
+    public async handler(argv: yargs.Arguments): Promise<void> {
+        const template = argv.template as TemplateName
+        const destDir = process.cwd()
+        const skipInstall = Boolean(argv["skip-install"] ?? argv.skipInstall)
+
+        try {
+            const srcDir = resolveTemplateDir(template)
+            copyTemplate(srcDir, destDir)
+            assertScaffolded(destDir, template)
+
+            console.log(`Iniquity template ${template} installed.`)
+
+            if (!skipInstall) {
+                try {
+                    await execAsync("npm install", { cwd: destDir })
+                    console.log(`Template ${template} dependencies installed.`)
+                } catch (err) {
+                    const message = err instanceof Error ? err.message : String(err)
+                    throw new Error(`Failed to install template dependencies: ${message}`)
+                }
             }
-
-            if (argv.template === "euphoria") {
-                copyfiles([path.join(__dirname, "../../../../templates/src/euphoria/*"), "."], { up: true, all: true }, (err) => {})
-                copyfiles([path.join(__dirname, "../../../../templates/src/euphoria/.vscode/*"), ".vscode"], { up: true, all: true }, (err) => {})
-                copyfiles([path.join(__dirname, "../../../../templates/src/euphoria/assets/*"), "assets"], { up: true, all: true }, (err) => {})
-            }
-
-            console.log(`Iniquity template ${argv.template} installed.`)
-
-            setTimeout(() => {
-                exec("npm install", (err, stdout, stderr) => {
-                    if (err) {
-                        console.error(err)
-                        return
-                    }
-
-                    console.log(`Template ${argv.template} dependencies installed.`)
-                })
-            }, 3000)
+        } catch (err) {
+            const message = err instanceof Error ? err.message : String(err)
+            console.error(`[iq init] ${message}`)
+            process.exitCode = 1
         }
     }
 }

@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[cli/src/lib/session.ts:50](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/session.ts#L50)
+[packages/cli/src/lib/session.ts:60](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L60)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[cli/src/lib/session.ts:51](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/session.ts#L51)
+[packages/cli/src/lib/session.ts:61](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L61)

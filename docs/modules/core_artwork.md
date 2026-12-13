@@ -46,4 +46,4 @@ UTF-8 encoded string
 
 #### Defined in
 
-[core/src/artwork.ts:312](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/artwork.ts#L312)
+[packages/core/src/artwork.ts:312](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/artwork.ts#L312)
