@@ -288,6 +288,98 @@ export function initUserDatabase(bbsPath: string): void {
     globalUserDatabase = new JSONUserDatabase(dataPath)
 }
 
+/** Default scrypt cost parameters (Node-friendly; recorded in the stored hash). */
+export const SCRYPT_PARAMS = {
+    N: 16384,
+    r: 8,
+    p: 1,
+    keyLen: 32,
+    saltLen: 16
+} as const
+
+const SCRYPT_PREFIX = "scrypt$"
+
+/**
+ * Hash a password with salted scrypt into a self-describing string:
+ * `scrypt$N$r$p$salt$hash` (salt and hash are hex).
+ */
+export function hashPassword(password: string): string {
+    const salt = crypto.randomBytes(SCRYPT_PARAMS.saltLen)
+    const derived = crypto.scryptSync(password, salt, SCRYPT_PARAMS.keyLen, {
+        N: SCRYPT_PARAMS.N,
+        r: SCRYPT_PARAMS.r,
+        p: SCRYPT_PARAMS.p
+    })
+    return `${SCRYPT_PREFIX}${SCRYPT_PARAMS.N}$${SCRYPT_PARAMS.r}$${SCRYPT_PARAMS.p}$${salt.toString("hex")}$${derived.toString("hex")}`
+}
+
+/**
+ * Legacy unsalted SHA-256 hex digest (pre-scrypt users).
+ */
+export function hashPasswordLegacySha256(password: string): string {
+    return crypto.createHash("sha256").update(password).digest("hex")
+}
+
+function timingSafeEqualHex(a: string, b: string): boolean {
+    try {
+        const bufA = Buffer.from(a, "hex")
+        const bufB = Buffer.from(b, "hex")
+        if (bufA.length === 0 || bufA.length !== bufB.length) return false
+        return crypto.timingSafeEqual(bufA, bufB)
+    } catch {
+        return false
+    }
+}
+
+function timingSafeEqualUtf8(a: string, b: string): boolean {
+    const bufA = Buffer.from(a, "utf8")
+    const bufB = Buffer.from(b, "utf8")
+    if (bufA.length !== bufB.length) return false
+    return crypto.timingSafeEqual(bufA, bufB)
+}
+
+/**
+ * Verify a password against a stored hash (scrypt or legacy SHA-256).
+ * Returns whether it matched and whether the caller should rehash/persist an upgrade.
+ */
+export function verifyPasswordHash(
+    password: string,
+    storedHash: string
+): { ok: boolean; needsUpgrade: boolean } {
+    if (!storedHash) return { ok: false, needsUpgrade: false }
+
+    if (storedHash.startsWith(SCRYPT_PREFIX)) {
+        const parts = storedHash.split("$")
+        // scrypt $ N $ r $ p $ salt $ hash  => 6 parts
+        if (parts.length !== 6) return { ok: false, needsUpgrade: false }
+        const N = parseInt(parts[1], 10)
+        const r = parseInt(parts[2], 10)
+        const p = parseInt(parts[3], 10)
+        const saltHex = parts[4]
+        const hashHex = parts[5]
+        if (![N, r, p].every((n) => Number.isFinite(n) && n > 0) || !saltHex || !hashHex) {
+            return { ok: false, needsUpgrade: false }
+        }
+        try {
+            const salt = Buffer.from(saltHex, "hex")
+            const expected = Buffer.from(hashHex, "hex")
+            const derived = crypto.scryptSync(password, salt, expected.length, { N, r, p })
+            const ok = expected.length === derived.length && crypto.timingSafeEqual(expected, derived)
+            // Upgrade if parameters are weaker / out of date relative to current defaults
+            const needsUpgrade =
+                ok && (N !== SCRYPT_PARAMS.N || r !== SCRYPT_PARAMS.r || p !== SCRYPT_PARAMS.p)
+            return { ok, needsUpgrade }
+        } catch {
+            return { ok: false, needsUpgrade: false }
+        }
+    }
+
+    // Legacy: unsalted SHA-256 hex (64 hex chars)
+    const legacy = hashPasswordLegacySha256(password)
+    const ok = timingSafeEqualHex(storedHash, legacy) || timingSafeEqualUtf8(storedHash, legacy)
+    return { ok, needsUpgrade: ok }
+}
+
 /**
  * User class for managing individual users
  */
@@ -391,18 +483,18 @@ export class IQUser {
     }
 
     /**
-     * Hash a password
+     * Hash a password (salted scrypt)
      */
     private hashPassword(password: string): string {
-        return crypto.createHash("sha256").update(password).digest("hex")
+        return hashPassword(password)
     }
 
     /**
-     * Verify password
+     * Verify password (scrypt or legacy SHA-256)
      */
-    private verifyPassword(password: string): boolean {
-        if (!this.data) return false
-        return this.data.passwordHash === this.hashPassword(password)
+    private verifyPassword(password: string): { ok: boolean; needsUpgrade: boolean } {
+        if (!this.data) return { ok: false, needsUpgrade: false }
+        return verifyPasswordHash(password, this.data.passwordHash)
     }
 
     /**
@@ -419,12 +511,18 @@ export class IQUser {
             return false
         }
 
-        if (!this.verifyPassword(pwd)) {
+        const result = this.verifyPassword(pwd)
+        if (!result.ok) {
             return false
         }
 
         this.isLoggedIn = true
         this.loginTime = new Date()
+
+        // Transparent migration: upgrade legacy (or outdated) hashes on successful login
+        if (result.needsUpgrade) {
+            this.data.passwordHash = this.hashPassword(pwd)
+        }
 
         // Update login stats
         this.data.lastLogin = new Date().toISOString()
@@ -580,7 +678,7 @@ export class IQUser {
      */
     changePassword(oldPassword: string, newPassword: string): boolean {
         if (!this.data) return false
-        if (!this.verifyPassword(oldPassword)) return false
+        if (!this.verifyPassword(oldPassword).ok) return false
 
         this.data.passwordHash = this.hashPassword(newPassword)
         return this.save()

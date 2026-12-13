@@ -32,6 +32,7 @@ import * as path from "path"
 import { createSocketFromWebSocket } from "./ws-socket-adapter"
 import type { WebSocket } from "ws"
 import { DEFAULT_TELNET_PORT } from "./defaults"
+import { resolveBindHost, warnIfNonLoopback } from "./security"
 
 export interface TelnetServerOptions {
     port?: number
@@ -58,7 +59,7 @@ export class TelnetServer {
     constructor(options: TelnetServerOptions = {}) {
         this.options = {
             port: options.port || DEFAULT_TELNET_PORT,
-            host: options.host || "0.0.0.0",
+            host: resolveBindHost(options.host, process.env.IQ_TELNET_HOST),
             programPath: options.programPath || path.join(process.cwd(), "iniquity.ts")
         }
     }
@@ -131,6 +132,7 @@ export class TelnetServer {
             })
 
             this.server.listen(this.options.port, this.options.host, () => {
+                warnIfNonLoopback("Telnet server", this.options.host, this.options.port)
                 console.log(`Iniquity BBS listening on ${this.options.host}:${this.options.port}`)
                 console.log(`Executing program: ${this.options.programPath}\n`)
                 activeServer = this
