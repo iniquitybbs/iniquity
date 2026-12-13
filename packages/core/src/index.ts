@@ -179,7 +179,11 @@ export {
     JSONUserDatabase,
     setUserDatabase,
     getUserDatabase,
-    initUserDatabase
+    initUserDatabase,
+    hashPassword,
+    hashPasswordLegacySha256,
+    verifyPasswordHash,
+    SCRYPT_PARAMS
 } from "./user"
 
 /**
