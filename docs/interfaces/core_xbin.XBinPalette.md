@@ -18,4 +18,4 @@ XBin palette (48 bytes - 16 colors x 3 RGB values)
 
 #### Defined in
 
-[packages/core/src/xbin.ts:86](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L86)
+[packages/core/src/xbin.ts:86](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/xbin.ts#L86)

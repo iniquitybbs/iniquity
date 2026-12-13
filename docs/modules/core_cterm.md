@@ -52,7 +52,7 @@ CTerm device attribute flags
 
 #### Defined in
 
-[packages/core/src/cterm.ts:53](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/cterm.ts#L53)
+[packages/core/src/cterm.ts:53](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/cterm.ts#L53)
 
 ___
 
@@ -79,4 +79,4 @@ CTerm version constants for feature support
 
 #### Defined in
 
-[packages/core/src/cterm.ts:37](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/cterm.ts#L37)
+[packages/core/src/cterm.ts:37](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/cterm.ts#L37)

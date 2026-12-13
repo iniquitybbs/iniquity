@@ -75,7 +75,7 @@ Session class implements IQOutput interface for use with core Runtime
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:117](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L117)
+[packages/cli/src/lib/session.ts:117](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L117)
 
 ## Properties
 
@@ -87,7 +87,7 @@ Connection timestamp
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:100](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L100)
+[packages/cli/src/lib/session.ts:100](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L100)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:102](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L102)
+[packages/cli/src/lib/session.ts:102](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L102)
 
 ___
 
@@ -109,7 +109,7 @@ Node number assigned by the server
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:94](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L94)
+[packages/cli/src/lib/session.ts:94](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L94)
 
 ___
 
@@ -121,7 +121,7 @@ Username when logged in (set by BBS layer for snack target by user)
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:97](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L97)
+[packages/cli/src/lib/session.ts:97](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L97)
 
 ___
 
@@ -133,7 +133,7 @@ Sentinel for mouse events in the queue (followed by "x:y")
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:91](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L91)
+[packages/cli/src/lib/session.ts:91](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L91)
 
 ## Methods
 
@@ -153,7 +153,7 @@ IQOutput.clearInputQueue
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:669](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L669)
+[packages/cli/src/lib/session.ts:669](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L669)
 
 ___
 
@@ -173,7 +173,7 @@ IQOutput.close
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:689](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L689)
+[packages/cli/src/lib/session.ts:689](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L689)
 
 ___
 
@@ -193,7 +193,7 @@ IQOutput.getClientSuggestsUtf8
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:421](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L421)
+[packages/cli/src/lib/session.ts:421](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L421)
 
 ___
 
@@ -213,7 +213,7 @@ IQOutput.getEncoding
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:414](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L414)
+[packages/cli/src/lib/session.ts:414](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L414)
 
 ___
 
@@ -233,7 +233,7 @@ IQOutput.getHeight
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:597](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L597)
+[packages/cli/src/lib/session.ts:597](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L597)
 
 ___
 
@@ -253,7 +253,7 @@ IQOutput.getLineCount
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:541](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L541)
+[packages/cli/src/lib/session.ts:541](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L541)
 
 ___
 
@@ -273,7 +273,7 @@ IQOutput.getMCIProcessor
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:466](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L466)
+[packages/cli/src/lib/session.ts:466](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L466)
 
 ___
 
@@ -291,7 +291,7 @@ IQOutput.getNextSnack
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:678](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L678)
+[packages/cli/src/lib/session.ts:678](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L678)
 
 ___
 
@@ -311,7 +311,7 @@ IQOutput.getPendingActions
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:450](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L450)
+[packages/cli/src/lib/session.ts:450](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L450)
 
 ___
 
@@ -331,7 +331,7 @@ IQOutput.getWidth
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:590](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L590)
+[packages/cli/src/lib/session.ts:590](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L590)
 
 ___
 
@@ -351,7 +351,7 @@ IQOutput.hasInput
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:662](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L662)
+[packages/cli/src/lib/session.ts:662](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L662)
 
 ___
 
@@ -367,7 +367,7 @@ Check if there are pending actions
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:459](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L459)
+[packages/cli/src/lib/session.ts:459](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L459)
 
 ___
 
@@ -393,7 +393,7 @@ IQOutput.incrementLineCount
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:555](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L555)
+[packages/cli/src/lib/session.ts:555](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L555)
 
 ___
 
@@ -413,7 +413,7 @@ IQOutput.isPauseAborted
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:562](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L562)
+[packages/cli/src/lib/session.ts:562](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L562)
 
 ___
 
@@ -433,7 +433,7 @@ IQOutput.isPauseEnabled
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:576](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L576)
+[packages/cli/src/lib/session.ts:576](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L576)
 
 ___
 
@@ -459,7 +459,7 @@ IQOutput.processMCI
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:480](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L480)
+[packages/cli/src/lib/session.ts:480](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L480)
 
 ___
 
@@ -486,7 +486,7 @@ IQOutput.pushSnack
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:674](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L674)
+[packages/cli/src/lib/session.ts:674](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L674)
 
 ___
 
@@ -506,7 +506,7 @@ IQOutput.readKey
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:531](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L531)
+[packages/cli/src/lib/session.ts:531](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L531)
 
 ___
 
@@ -528,7 +528,7 @@ IQOutput.readKeyNonBlocking
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:652](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L652)
+[packages/cli/src/lib/session.ts:652](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L652)
 
 ___
 
@@ -548,7 +548,7 @@ IQOutput.readLine
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:487](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L487)
+[packages/cli/src/lib/session.ts:487](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L487)
 
 ___
 
@@ -568,7 +568,7 @@ IQOutput.resetLineCount
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:548](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L548)
+[packages/cli/src/lib/session.ts:548](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L548)
 
 ___
 
@@ -590,7 +590,7 @@ Set cursor style (if supported)
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:627](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L627)
+[packages/cli/src/lib/session.ts:627](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L627)
 
 ___
 
@@ -612,7 +612,7 @@ Set emulated baud rate (if supported)
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:618](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L618)
+[packages/cli/src/lib/session.ts:618](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L618)
 
 ___
 
@@ -638,7 +638,7 @@ IQOutput.setEncoding
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:428](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L428)
+[packages/cli/src/lib/session.ts:428](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L428)
 
 ___
 
@@ -664,7 +664,7 @@ IQOutput.setMCIContext
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:473](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L473)
+[packages/cli/src/lib/session.ts:473](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L473)
 
 ___
 
@@ -690,7 +690,7 @@ IQOutput.setPauseAborted
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:569](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L569)
+[packages/cli/src/lib/session.ts:569](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L569)
 
 ___
 
@@ -716,7 +716,7 @@ IQOutput.setPauseEnabled
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:583](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L583)
+[packages/cli/src/lib/session.ts:583](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L583)
 
 ___
 
@@ -743,7 +743,7 @@ IQOutput.setSyncTermFont
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:604](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L604)
+[packages/cli/src/lib/session.ts:604](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L604)
 
 ___
 
@@ -766,7 +766,7 @@ Used so snacks and events are processed when waiting in popup/pause/choice etc.
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:524](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L524)
+[packages/cli/src/lib/session.ts:524](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L524)
 
 ___
 
@@ -790,7 +790,7 @@ IQOutput.setUsername
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:682](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L682)
+[packages/cli/src/lib/session.ts:682](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L682)
 
 ___
 
@@ -810,7 +810,7 @@ IQOutput.supportsFonts
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:644](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L644)
+[packages/cli/src/lib/session.ts:644](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L644)
 
 ___
 
@@ -826,7 +826,7 @@ Check if client supports iCE colors
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:637](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L637)
+[packages/cli/src/lib/session.ts:637](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L637)
 
 ___
 
@@ -847,7 +847,7 @@ IQOutput.waitKey
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:498](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L498)
+[packages/cli/src/lib/session.ts:498](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L498)
 
 ___
 
@@ -873,7 +873,7 @@ IQOutput.write
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:403](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L403)
+[packages/cli/src/lib/session.ts:403](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L403)
 
 ___
 
@@ -899,4 +899,4 @@ IQOutput.writeMCI
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:437](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L437)
+[packages/cli/src/lib/session.ts:437](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L437)

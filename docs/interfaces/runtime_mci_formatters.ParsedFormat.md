@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[packages/core/src/mci/formatters.ts:36](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/formatters.ts#L36)
+[packages/core/src/mci/formatters.ts:36](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/formatters.ts#L36)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/formatters.ts:37](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/formatters.ts#L37)
+[packages/core/src/mci/formatters.ts:37](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/formatters.ts#L37)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/formatters.ts:39](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/formatters.ts#L39)
+[packages/core/src/mci/formatters.ts:39](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/formatters.ts#L39)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/formatters.ts:38](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/formatters.ts#L38)
+[packages/core/src/mci/formatters.ts:38](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/formatters.ts#L38)

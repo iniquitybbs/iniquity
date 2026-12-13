@@ -18,4 +18,4 @@ Assets constructor options
 
 #### Defined in
 
-[packages/archive/src/index.ts:59](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/archive/src/index.ts#L59)
+[packages/archive/src/index.ts:59](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/archive/src/index.ts#L59)

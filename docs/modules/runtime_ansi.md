@@ -57,4 +57,4 @@ CGA Color attribute constants for cell-based graphics
 
 #### Defined in
 
-[packages/core/src/ansi.ts:30](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/ansi.ts#L30)
+[packages/core/src/ansi.ts:30](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/ansi.ts#L30)

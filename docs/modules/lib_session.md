@@ -32,7 +32,7 @@ Input mode determines how incoming characters are handled
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:67](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L67)
+[packages/cli/src/lib/session.ts:67](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L67)
 
 ___
 
@@ -42,4 +42,4 @@ ___
 
 #### Defined in
 
-[packages/cli/src/lib/session.ts:40](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/session.ts#L40)
+[packages/cli/src/lib/session.ts:40](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/session.ts#L40)

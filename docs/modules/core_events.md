@@ -52,7 +52,7 @@ Event handler function type
 
 #### Defined in
 
-[packages/core/src/events.ts:49](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/events.ts#L49)
+[packages/core/src/events.ts:49](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/events.ts#L49)
 
 ## Variables
 
@@ -65,4 +65,4 @@ Use this for application-wide event handling
 
 #### Defined in
 
-[packages/core/src/events.ts:291](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/events.ts#L291)
+[packages/core/src/events.ts:291](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/events.ts#L291)

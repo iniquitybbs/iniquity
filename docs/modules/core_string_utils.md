@@ -48,7 +48,7 @@ Text with newlines prepended
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:97](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L97)
+[packages/core/src/string-utils.ts:97](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L97)
 
 ___
 
@@ -80,7 +80,7 @@ Centered text with padding
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:57](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L57)
+[packages/core/src/string-utils.ts:57](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L57)
 
 ___
 
@@ -112,7 +112,7 @@ Colorized text with ANSI codes
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:41](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L41)
+[packages/core/src/string-utils.ts:41](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L41)
 
 ___
 
@@ -138,7 +138,7 @@ Text with cursor positioning
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:187](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L187)
+[packages/core/src/string-utils.ts:187](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L187)
 
 ___
 
@@ -163,7 +163,7 @@ Left-aligned text with right padding
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:71](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L71)
+[packages/core/src/string-utils.ts:71](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L71)
 
 ___
 
@@ -187,7 +187,7 @@ Lowercase text
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:205](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L205)
+[packages/core/src/string-utils.ts:205](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L205)
 
 ___
 
@@ -221,7 +221,7 @@ Padded text
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:163](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L163)
+[packages/core/src/string-utils.ts:163](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L163)
 
 ___
 
@@ -246,7 +246,7 @@ Repeated text
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:224](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L224)
+[packages/core/src/string-utils.ts:224](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L224)
 
 ___
 
@@ -271,7 +271,7 @@ Right-aligned text with left padding
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:84](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L84)
+[packages/core/src/string-utils.ts:84](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L84)
 
 ___
 
@@ -302,7 +302,7 @@ Text with ANSI codes removed
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:116](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L116)
+[packages/core/src/string-utils.ts:116](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L116)
 
 ___
 
@@ -326,7 +326,7 @@ Title-cased text
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:214](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L214)
+[packages/core/src/string-utils.ts:214](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L214)
 
 ___
 
@@ -352,7 +352,7 @@ Truncated text
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:142](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L142)
+[packages/core/src/string-utils.ts:142](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L142)
 
 ___
 
@@ -376,7 +376,7 @@ Uppercase text
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:196](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L196)
+[packages/core/src/string-utils.ts:196](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L196)
 
 ___
 
@@ -407,4 +407,4 @@ Visible character count
 
 #### Defined in
 
-[packages/core/src/string-utils.ts:131](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/string-utils.ts#L131)
+[packages/core/src/string-utils.ts:131](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/string-utils.ts#L131)

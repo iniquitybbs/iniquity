@@ -62,7 +62,7 @@ Helper function to extract background from attribute
 
 #### Defined in
 
-[packages/core/src/graphic.ts:904](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/graphic.ts#L904)
+[packages/core/src/graphic.ts:904](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/graphic.ts#L904)
 
 ___
 
@@ -84,7 +84,7 @@ Helper function to extract foreground from attribute
 
 #### Defined in
 
-[packages/core/src/graphic.ts:897](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/graphic.ts#L897)
+[packages/core/src/graphic.ts:897](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/graphic.ts#L897)
 
 ___
 
@@ -106,7 +106,7 @@ Helper function to check if blink is set
 
 #### Defined in
 
-[packages/core/src/graphic.ts:911](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/graphic.ts#L911)
+[packages/core/src/graphic.ts:911](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/graphic.ts#L911)
 
 ___
 
@@ -130,4 +130,4 @@ Helper function to create attribute from components
 
 #### Defined in
 
-[packages/core/src/graphic.ts:888](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/graphic.ts#L888)
+[packages/core/src/graphic.ts:888](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/graphic.ts#L888)

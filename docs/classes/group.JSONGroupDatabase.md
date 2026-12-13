@@ -38,7 +38,7 @@ JSON file-based group database
 
 #### Defined in
 
-[packages/core/src/group.ts:232](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L232)
+[packages/core/src/group.ts:232](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L232)
 
 ## Methods
 
@@ -62,7 +62,7 @@ JSON file-based group database
 
 #### Defined in
 
-[packages/core/src/group.ts:306](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L306)
+[packages/core/src/group.ts:306](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L306)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/group.ts:335](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L335)
+[packages/core/src/group.ts:335](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L335)
 
 ___
 
@@ -110,7 +110,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/group.ts:348](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L348)
+[packages/core/src/group.ts:348](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L348)
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/group.ts:356](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L356)
+[packages/core/src/group.ts:356](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L356)
 
 ___
 
@@ -146,7 +146,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/group.ts:352](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L352)
+[packages/core/src/group.ts:352](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L352)
 
 ___
 
@@ -170,7 +170,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/group.ts:289](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L289)
+[packages/core/src/group.ts:289](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L289)
 
 ___
 
@@ -194,4 +194,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/group.ts:293](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L293)
+[packages/core/src/group.ts:293](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L293)

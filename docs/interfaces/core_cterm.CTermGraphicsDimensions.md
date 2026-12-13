@@ -19,7 +19,7 @@ Graphics dimensions
 
 #### Defined in
 
-[packages/core/src/cterm.ts:102](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/cterm.ts#L102)
+[packages/core/src/cterm.ts:102](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/cterm.ts#L102)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/cterm.ts:101](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/cterm.ts#L101)
+[packages/core/src/cterm.ts:101](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/cterm.ts#L101)

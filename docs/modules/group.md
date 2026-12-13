@@ -41,7 +41,7 @@ Default permissions for different access levels
 
 #### Defined in
 
-[packages/core/src/group.ts:88](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L88)
+[packages/core/src/group.ts:88](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L88)
 
 ## Functions
 
@@ -55,7 +55,7 @@ Default permissions for different access levels
 
 #### Defined in
 
-[packages/core/src/group.ts:370](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L370)
+[packages/core/src/group.ts:370](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L370)
 
 ___
 
@@ -77,7 +77,7 @@ Initialize the group database with a BBS-specific data path
 
 #### Defined in
 
-[packages/core/src/group.ts:381](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L381)
+[packages/core/src/group.ts:381](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L381)
 
 ___
 
@@ -97,4 +97,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/group.ts:366](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L366)
+[packages/core/src/group.ts:366](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/group.ts#L366)

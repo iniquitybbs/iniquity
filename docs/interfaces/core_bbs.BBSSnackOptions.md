@@ -22,7 +22,7 @@ Corner of the terminal (default 'bottom-right')
 
 #### Defined in
 
-[packages/core/src/bbs.ts:133](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L133)
+[packages/core/src/bbs.ts:133](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L133)
 
 ___
 
@@ -34,7 +34,7 @@ Duration in ms before the snack fades (default 3000)
 
 #### Defined in
 
-[packages/core/src/bbs.ts:135](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L135)
+[packages/core/src/bbs.ts:135](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L135)
 
 ___
 
@@ -46,4 +46,4 @@ Who receives the snack (default 'current')
 
 #### Defined in
 
-[packages/core/src/bbs.ts:137](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L137)
+[packages/core/src/bbs.ts:137](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L137)

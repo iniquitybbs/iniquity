@@ -24,7 +24,7 @@ Default HTTP API port (override with IQ_API_PORT).
 
 #### Defined in
 
-[packages/cli/src/lib/defaults.ts:10](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/defaults.ts#L10)
+[packages/cli/src/lib/defaults.ts:10](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/defaults.ts#L10)
 
 ___
 
@@ -36,7 +36,7 @@ Default telnet listen/connect port (non-root; override with --port or IQ_PORT).
 
 #### Defined in
 
-[packages/cli/src/lib/defaults.ts:7](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/defaults.ts#L7)
+[packages/cli/src/lib/defaults.ts:7](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/defaults.ts#L7)
 
 ## Functions
 
@@ -54,7 +54,7 @@ A positive TCP port number.
 
 #### Defined in
 
-[packages/cli/src/lib/defaults.ts:33](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/defaults.ts#L33)
+[packages/cli/src/lib/defaults.ts:33](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/defaults.ts#L33)
 
 ___
 
@@ -78,4 +78,4 @@ A positive TCP port number.
 
 #### Defined in
 
-[packages/cli/src/lib/defaults.ts:17](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/defaults.ts#L17)
+[packages/cli/src/lib/defaults.ts:17](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/defaults.ts#L17)

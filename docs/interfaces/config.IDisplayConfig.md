@@ -25,7 +25,7 @@ Display configuration
 
 #### Defined in
 
-[packages/core/src/config.ts:74](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L74)
+[packages/core/src/config.ts:74](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L74)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:73](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L73)
+[packages/core/src/config.ts:73](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L73)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:70](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L70)
+[packages/core/src/config.ts:70](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L70)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:71](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L71)
+[packages/core/src/config.ts:71](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L71)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:69](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L69)
+[packages/core/src/config.ts:69](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L69)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:68](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L68)
+[packages/core/src/config.ts:68](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L68)
 
 ___
 
@@ -87,7 +87,7 @@ When to apply or ask for UTF-8: detect (auto), ask (prompt), cp437/utf8 (force)
 
 #### Defined in
 
-[packages/core/src/config.ts:76](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L76)
+[packages/core/src/config.ts:76](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L76)
 
 ___
 
@@ -97,4 +97,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:72](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L72)
+[packages/core/src/config.ts:72](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L72)

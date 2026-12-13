@@ -58,7 +58,7 @@ Default scrypt cost parameters (Node-friendly; recorded in the stored hash).
 
 #### Defined in
 
-[packages/core/src/user.ts:292](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L292)
+[packages/core/src/user.ts:292](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L292)
 
 ## Functions
 
@@ -72,7 +72,7 @@ Default scrypt cost parameters (Node-friendly; recorded in the stored hash).
 
 #### Defined in
 
-[packages/core/src/user.ts:275](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L275)
+[packages/core/src/user.ts:275](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L275)
 
 ___
 
@@ -95,7 +95,7 @@ Hash a password with salted scrypt into a self-describing string:
 
 #### Defined in
 
-[packages/core/src/user.ts:306](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L306)
+[packages/core/src/user.ts:306](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L306)
 
 ___
 
@@ -117,7 +117,7 @@ Legacy unsalted SHA-256 hex digest (pre-scrypt users).
 
 #### Defined in
 
-[packages/core/src/user.ts:319](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L319)
+[packages/core/src/user.ts:319](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L319)
 
 ___
 
@@ -139,7 +139,7 @@ Initialize the user database with a BBS-specific data path
 
 #### Defined in
 
-[packages/core/src/user.ts:286](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L286)
+[packages/core/src/user.ts:286](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L286)
 
 ___
 
@@ -159,7 +159,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/user.ts:271](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L271)
+[packages/core/src/user.ts:271](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L271)
 
 ___
 
@@ -188,4 +188,4 @@ Returns whether it matched and whether the caller should rehash/persist an upgra
 
 #### Defined in
 
-[packages/core/src/user.ts:345](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L345)
+[packages/core/src/user.ts:345](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L345)

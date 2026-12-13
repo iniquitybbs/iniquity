@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[packages/core/src/decorators.ts:45](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators.ts#L45)
+[packages/core/src/decorators.ts:45](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/decorators.ts#L45)

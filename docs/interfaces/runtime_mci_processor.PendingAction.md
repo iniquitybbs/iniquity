@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[packages/core/src/mci/processor.ts:64](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/processor.ts#L64)
+[packages/core/src/mci/processor.ts:64](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/processor.ts#L64)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/processor.ts:63](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/processor.ts#L63)
+[packages/core/src/mci/processor.ts:63](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/processor.ts#L63)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/processor.ts:62](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/processor.ts#L62)
+[packages/core/src/mci/processor.ts:62](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/processor.ts#L62)

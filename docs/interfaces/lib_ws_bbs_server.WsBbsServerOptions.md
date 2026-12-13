@@ -20,7 +20,7 @@ Allowed Origin values (exact or host prefix). Defaults from IQ_WS_ORIGINS or loc
 
 #### Defined in
 
-[packages/cli/src/lib/ws-bbs-server.ts:43](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/ws-bbs-server.ts#L43)
+[packages/cli/src/lib/ws-bbs-server.ts:38](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/ws-bbs-server.ts#L38)
 
 ___
 
@@ -32,7 +32,7 @@ Max inbound WebSocket frame size in bytes.
 
 #### Defined in
 
-[packages/cli/src/lib/ws-bbs-server.ts:47](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/ws-bbs-server.ts#L47)
+[packages/cli/src/lib/ws-bbs-server.ts:42](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/ws-bbs-server.ts#L42)
 
 ___
 
@@ -44,4 +44,4 @@ Optional shared secret. Defaults to IQ_WS_TOKEN (falls back to IQ_API_TOKEN if u
 
 #### Defined in
 
-[packages/cli/src/lib/ws-bbs-server.ts:45](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/ws-bbs-server.ts#L45)
+[packages/cli/src/lib/ws-bbs-server.ts:40](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/ws-bbs-server.ts#L40)

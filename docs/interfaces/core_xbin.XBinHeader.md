@@ -26,7 +26,7 @@ XBin header structure
 
 #### Defined in
 
-[packages/core/src/xbin.ts:73](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L73)
+[packages/core/src/xbin.ts:73](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/xbin.ts#L73)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/xbin.ts:74](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L74)
+[packages/core/src/xbin.ts:74](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/xbin.ts#L74)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/xbin.ts:79](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L79)
+[packages/core/src/xbin.ts:79](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/xbin.ts#L79)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/xbin.ts:76](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L76)
+[packages/core/src/xbin.ts:76](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/xbin.ts#L76)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/xbin.ts:78](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L78)
+[packages/core/src/xbin.ts:78](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/xbin.ts#L78)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/xbin.ts:75](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L75)
+[packages/core/src/xbin.ts:75](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/xbin.ts#L75)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/xbin.ts:72](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L72)
+[packages/core/src/xbin.ts:72](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/xbin.ts#L72)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/xbin.ts:77](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L77)
+[packages/core/src/xbin.ts:77](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/xbin.ts#L77)
 
 ___
 
@@ -106,4 +106,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/xbin.ts:71](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L71)
+[packages/core/src/xbin.ts:71](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/xbin.ts#L71)

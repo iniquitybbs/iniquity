@@ -29,7 +29,7 @@ Default bind address: loopback only.
 
 #### Defined in
 
-[packages/cli/src/lib/security.ts:9](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/security.ts#L9)
+[packages/cli/src/lib/security.ts:9](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/security.ts#L9)
 
 ___
 
@@ -41,7 +41,7 @@ Sensible WebSocket max payload (64 KiB) for terminal I/O.
 
 #### Defined in
 
-[packages/cli/src/lib/security.ts:12](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/security.ts#L12)
+[packages/cli/src/lib/security.ts:12](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/security.ts#L12)
 
 ## Functions
 
@@ -63,7 +63,7 @@ True when host is a loopback / localhost address.
 
 #### Defined in
 
-[packages/cli/src/lib/security.ts:17](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/security.ts#L17)
+[packages/cli/src/lib/security.ts:17](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/security.ts#L17)
 
 ___
 
@@ -88,7 +88,7 @@ Allowlist entries may be exact origins or scheme+host prefixes (any port).
 
 #### Defined in
 
-[packages/cli/src/lib/security.ts:96](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/security.ts#L96)
+[packages/cli/src/lib/security.ts:96](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/security.ts#L96)
 
 ___
 
@@ -110,7 +110,7 @@ Extract Bearer token from an Authorization header value.
 
 #### Defined in
 
-[packages/cli/src/lib/security.ts:63](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/security.ts#L63)
+[packages/cli/src/lib/security.ts:63](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/security.ts#L63)
 
 ___
 
@@ -133,7 +133,7 @@ Resolve a bind host from explicit option, env var, then default loopback.
 
 #### Defined in
 
-[packages/cli/src/lib/security.ts:25](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/security.ts#L25)
+[packages/cli/src/lib/security.ts:25](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/security.ts#L25)
 
 ___
 
@@ -156,7 +156,7 @@ Empty / unset yields safe local defaults.
 
 #### Defined in
 
-[packages/cli/src/lib/security.ts:74](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/security.ts#L74)
+[packages/cli/src/lib/security.ts:74](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/security.ts#L74)
 
 ___
 
@@ -179,7 +179,7 @@ Timing-safe comparison of two strings (UTF-8). Returns false if lengths differ.
 
 #### Defined in
 
-[packages/cli/src/lib/security.ts:48](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/security.ts#L48)
+[packages/cli/src/lib/security.ts:48](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/security.ts#L48)
 
 ___
 
@@ -203,4 +203,4 @@ Log a clear warning when binding to a non-loopback address.
 
 #### Defined in
 
-[packages/cli/src/lib/security.ts:36](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/security.ts#L36)
+[packages/cli/src/lib/security.ts:36](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/security.ts#L36)

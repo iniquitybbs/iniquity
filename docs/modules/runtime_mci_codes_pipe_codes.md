@@ -39,7 +39,7 @@ Oblivion/2 and Synchronet compatible pipe color codes
 
 #### Defined in
 
-[packages/core/src/mci/codes/pipe-codes.ts:193](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/pipe-codes.ts#L193)
+[packages/core/src/mci/codes/pipe-codes.ts:193](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/pipe-codes.ts#L193)
 
 ___
 
@@ -59,4 +59,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/codes/pipe-codes.ts:183](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/pipe-codes.ts#L183)
+[packages/core/src/mci/codes/pipe-codes.ts:183](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/pipe-codes.ts#L183)

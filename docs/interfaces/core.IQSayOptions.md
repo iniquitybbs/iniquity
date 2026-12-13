@@ -20,7 +20,7 @@ Options for say() function
 
 #### Defined in
 
-[packages/core/src/core.ts:95](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L95)
+[packages/core/src/core.ts:95](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L95)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/core.ts:93](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L93)
+[packages/core/src/core.ts:93](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L93)
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/core.ts:94](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L94)
+[packages/core/src/core.ts:94](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L94)

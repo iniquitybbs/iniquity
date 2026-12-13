@@ -21,7 +21,7 @@ Shared secret for Authorization: Bearer. Defaults to IQ_API_TOKEN.
 
 #### Defined in
 
-[packages/cli/src/lib/api-server.ts:50](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/api-server.ts#L50)
+[packages/cli/src/lib/api-server.ts:44](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/api-server.ts#L44)
 
 ___
 
@@ -33,7 +33,7 @@ BBS root directory (containing iniquity.json and optionally package.json). Used 
 
 #### Defined in
 
-[packages/cli/src/lib/api-server.ts:52](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/api-server.ts#L52)
+[packages/cli/src/lib/api-server.ts:46](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/api-server.ts#L46)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[packages/cli/src/lib/api-server.ts:48](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/api-server.ts#L48)
+[packages/cli/src/lib/api-server.ts:42](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/api-server.ts#L42)
 
 ___
 
@@ -53,4 +53,4 @@ ___
 
 #### Defined in
 
-[packages/cli/src/lib/api-server.ts:47](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/api-server.ts#L47)
+[packages/cli/src/lib/api-server.ts:41](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/api-server.ts#L41)

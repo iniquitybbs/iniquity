@@ -34,4 +34,4 @@ Returns the server instance so the caller can close it.
 
 #### Defined in
 
-[packages/cli/src/lib/api-server.ts:262](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/api-server.ts#L262)
+[packages/cli/src/lib/api-server.ts:256](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/api-server.ts#L256)

@@ -44,7 +44,7 @@ const init: yargs.CommandModule = new Init()
 
 #### Defined in
 
-[packages/cli/src/commands/init.ts:186](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/init.ts#L186)
+[packages/cli/src/commands/init.ts:186](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/init.ts#L186)
 
 ## Functions
 
@@ -67,7 +67,7 @@ Recursively copy a template into the destination directory.
 
 #### Defined in
 
-[packages/cli/src/commands/init.ts:95](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/init.ts#L95)
+[packages/cli/src/commands/init.ts:95](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/init.ts#L95)
 
 ___
 
@@ -90,4 +90,4 @@ or from the monorepo layout when developing locally.
 
 #### Defined in
 
-[packages/cli/src/commands/init.ts:55](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/init.ts#L55)
+[packages/cli/src/commands/init.ts:55](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/init.ts#L55)

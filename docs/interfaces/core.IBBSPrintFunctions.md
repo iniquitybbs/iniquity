@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[packages/core/src/core.ts:74](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L74)
+[packages/core/src/core.ts:74](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L74)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/core.ts:75](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L75)
+[packages/core/src/core.ts:75](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L75)

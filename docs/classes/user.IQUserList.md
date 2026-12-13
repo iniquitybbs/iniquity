@@ -30,7 +30,7 @@ User list utilities
 
 #### Defined in
 
-[packages/core/src/user.ts:703](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L703)
+[packages/core/src/user.ts:703](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L703)
 
 ## Methods
 
@@ -46,7 +46,7 @@ Get all users
 
 #### Defined in
 
-[packages/core/src/user.ts:710](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L710)
+[packages/core/src/user.ts:710](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L710)
 
 ___
 
@@ -68,7 +68,7 @@ Get users by access level
 
 #### Defined in
 
-[packages/core/src/user.ts:745](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L745)
+[packages/core/src/user.ts:745](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L745)
 
 ___
 
@@ -84,7 +84,7 @@ Get user count
 
 #### Defined in
 
-[packages/core/src/user.ts:717](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L717)
+[packages/core/src/user.ts:717](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L717)
 
 ___
 
@@ -106,7 +106,7 @@ Find user by email
 
 #### Defined in
 
-[packages/core/src/user.ts:734](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L734)
+[packages/core/src/user.ts:734](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L734)
 
 ___
 
@@ -128,7 +128,7 @@ Find user by handle
 
 #### Defined in
 
-[packages/core/src/user.ts:724](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L724)
+[packages/core/src/user.ts:724](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L724)
 
 ___
 
@@ -150,7 +150,7 @@ Get new users
 
 #### Defined in
 
-[packages/core/src/user.ts:782](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L782)
+[packages/core/src/user.ts:782](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L782)
 
 ___
 
@@ -172,7 +172,7 @@ Get recently active users
 
 #### Defined in
 
-[packages/core/src/user.ts:772](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L772)
+[packages/core/src/user.ts:772](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L772)
 
 ___
 
@@ -194,7 +194,7 @@ Get top users by calls
 
 #### Defined in
 
-[packages/core/src/user.ts:752](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L752)
+[packages/core/src/user.ts:752](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L752)
 
 ___
 
@@ -216,4 +216,4 @@ Get top users by posts
 
 #### Defined in
 
-[packages/core/src/user.ts:762](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L762)
+[packages/core/src/user.ts:762](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L762)

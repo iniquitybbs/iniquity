@@ -21,7 +21,7 @@ Avatar data structure
 
 #### Defined in
 
-[packages/core/src/avatar.ts:53](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L53)
+[packages/core/src/avatar.ts:53](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L53)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/avatar.ts:51](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L51)
+[packages/core/src/avatar.ts:51](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L51)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/avatar.ts:52](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L52)
+[packages/core/src/avatar.ts:52](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L52)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/avatar.ts:54](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L54)
+[packages/core/src/avatar.ts:54](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L54)

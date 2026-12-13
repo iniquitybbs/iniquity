@@ -26,4 +26,4 @@ Control code action from MCI processing
 
 #### Defined in
 
-[packages/core/src/output.ts:32](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/output.ts#L32)
+[packages/core/src/output.ts:32](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/output.ts#L32)

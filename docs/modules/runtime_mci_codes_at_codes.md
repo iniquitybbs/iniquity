@@ -54,7 +54,7 @@ Synchronet-compatible @-codes for dynamic content expansion
 
 #### Defined in
 
-[packages/core/src/mci/codes/at-codes.ts:29](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/at-codes.ts#L29)
+[packages/core/src/mci/codes/at-codes.ts:29](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/at-codes.ts#L29)
 
 ## Variables
 
@@ -64,7 +64,7 @@ Synchronet-compatible @-codes for dynamic content expansion
 
 #### Defined in
 
-[packages/core/src/mci/codes/at-codes.ts:201](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/at-codes.ts#L201)
+[packages/core/src/mci/codes/at-codes.ts:201](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/at-codes.ts#L201)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/codes/at-codes.ts:134](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/at-codes.ts#L134)
+[packages/core/src/mci/codes/at-codes.ts:134](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/at-codes.ts#L134)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/codes/at-codes.ts:187](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/at-codes.ts#L187)
+[packages/core/src/mci/codes/at-codes.ts:187](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/at-codes.ts#L187)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/codes/at-codes.ts:172](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/at-codes.ts#L172)
+[packages/core/src/mci/codes/at-codes.ts:172](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/at-codes.ts#L172)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/codes/at-codes.ts:165](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/at-codes.ts#L165)
+[packages/core/src/mci/codes/at-codes.ts:165](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/at-codes.ts#L165)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/codes/at-codes.ts:114](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/at-codes.ts#L114)
+[packages/core/src/mci/codes/at-codes.ts:114](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/at-codes.ts#L114)
 
 ___
 
@@ -124,7 +124,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/codes/at-codes.ts:151](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/at-codes.ts#L151)
+[packages/core/src/mci/codes/at-codes.ts:151](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/at-codes.ts#L151)
 
 ___
 
@@ -134,4 +134,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/codes/at-codes.ts:70](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/codes/at-codes.ts#L70)
+[packages/core/src/mci/codes/at-codes.ts:70](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/codes/at-codes.ts#L70)

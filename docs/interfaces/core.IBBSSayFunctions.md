@@ -31,7 +31,7 @@ Chainable functions returned by say/print
 
 #### Defined in
 
-[packages/core/src/core.ts:70](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L70)
+[packages/core/src/core.ts:70](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L70)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/core.ts:68](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L68)
+[packages/core/src/core.ts:68](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L68)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/core.ts:69](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L69)
+[packages/core/src/core.ts:69](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L69)

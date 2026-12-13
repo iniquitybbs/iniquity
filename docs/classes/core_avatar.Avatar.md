@@ -51,7 +51,7 @@ Avatar dimension constants
 
 #### Defined in
 
-[packages/core/src/avatar.ts:79](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L79)
+[packages/core/src/avatar.ts:79](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L79)
 
 ## Methods
 
@@ -73,7 +73,7 @@ Create avatar data object
 
 #### Defined in
 
-[packages/core/src/avatar.ts:275](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L275)
+[packages/core/src/avatar.ts:275](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L275)
 
 ___
 
@@ -96,7 +96,7 @@ Create a blank avatar with specified colors
 
 #### Defined in
 
-[packages/core/src/avatar.ts:294](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L294)
+[packages/core/src/avatar.ts:294](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L294)
 
 ___
 
@@ -123,7 +123,7 @@ Draw avatar at absolute screen position using Graphic.draw()
 
 #### Defined in
 
-[packages/core/src/avatar.ts:111](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L111)
+[packages/core/src/avatar.ts:111](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L111)
 
 ___
 
@@ -146,7 +146,7 @@ The graphic must be exactly 10x6 or will be cropped/padded
 
 #### Defined in
 
-[packages/core/src/avatar.ts:176](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L176)
+[packages/core/src/avatar.ts:176](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L176)
 
 ___
 
@@ -170,7 +170,7 @@ Create avatar from text (simple text rendering)
 
 #### Defined in
 
-[packages/core/src/avatar.ts:308](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L308)
+[packages/core/src/avatar.ts:308](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L308)
 
 ___
 
@@ -193,7 +193,7 @@ Creates a simple symmetric pattern based on the hash
 
 #### Defined in
 
-[packages/core/src/avatar.ts:203](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L203)
+[packages/core/src/avatar.ts:203](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L203)
 
 ___
 
@@ -215,7 +215,7 @@ Check if avatar data is enabled and valid
 
 #### Defined in
 
-[packages/core/src/avatar.ts:287](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L287)
+[packages/core/src/avatar.ts:287](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L287)
 
 ___
 
@@ -238,7 +238,7 @@ Returns true if the data is valid for use as an avatar
 
 #### Defined in
 
-[packages/core/src/avatar.ts:85](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L85)
+[packages/core/src/avatar.ts:85](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L85)
 
 ___
 
@@ -261,7 +261,7 @@ Load avatar from a BIN file
 
 #### Defined in
 
-[packages/core/src/avatar.ts:250](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L250)
+[packages/core/src/avatar.ts:250](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L250)
 
 ___
 
@@ -284,4 +284,4 @@ Show avatar at current cursor position using console output
 
 #### Defined in
 
-[packages/core/src/avatar.ts:149](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/avatar.ts#L149)
+[packages/core/src/avatar.ts:149](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/avatar.ts#L149)

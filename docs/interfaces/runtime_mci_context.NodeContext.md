@@ -23,7 +23,7 @@ Node context for multi-node BBS systems
 
 #### Defined in
 
-[packages/core/src/mci/context.ts:256](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/context.ts#L256)
+[packages/core/src/mci/context.ts:256](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/context.ts#L256)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/context.ts:254](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/context.ts#L254)
+[packages/core/src/mci/context.ts:254](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/context.ts#L254)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/context.ts:252](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/context.ts#L252)
+[packages/core/src/mci/context.ts:252](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/context.ts#L252)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/context.ts:255](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/context.ts#L255)
+[packages/core/src/mci/context.ts:255](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/context.ts#L255)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/context.ts:253](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/context.ts#L253)
+[packages/core/src/mci/context.ts:253](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/context.ts#L253)
 
 ___
 
@@ -73,4 +73,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/mci/context.ts:257](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/context.ts#L257)
+[packages/core/src/mci/context.ts:257](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/mci/context.ts#L257)

@@ -35,7 +35,7 @@ iq term localhost --port 2323
 
 #### Defined in
 
-[packages/cli/src/commands/term.ts:45](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/term.ts#L45)
+[packages/cli/src/commands/term.ts:45](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/term.ts#L45)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[packages/cli/src/commands/term.ts:98](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/term.ts#L98)
+[packages/cli/src/commands/term.ts:98](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/term.ts#L98)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[packages/cli/src/commands/term.ts:46](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/term.ts#L46)
+[packages/cli/src/commands/term.ts:46](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/term.ts#L46)
 
 ## Functions
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[packages/cli/src/commands/term.ts:48](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/term.ts#L48)
+[packages/cli/src/commands/term.ts:48](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/term.ts#L48)
 
 ___
 
@@ -95,4 +95,4 @@ ___
 
 #### Defined in
 
-[packages/cli/src/commands/term.ts:62](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/term.ts#L62)
+[packages/cli/src/commands/term.ts:62](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/term.ts#L62)

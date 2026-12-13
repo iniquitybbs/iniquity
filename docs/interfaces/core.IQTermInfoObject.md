@@ -19,7 +19,7 @@ Terminal info interface
 
 #### Defined in
 
-[packages/core/src/core.ts:60](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L60)
+[packages/core/src/core.ts:60](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L60)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/core.ts:61](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L61)
+[packages/core/src/core.ts:61](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L61)

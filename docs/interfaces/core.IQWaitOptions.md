@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[packages/core/src/core.ts:99](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/core.ts#L99)
+[packages/core/src/core.ts:99](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/core.ts#L99)

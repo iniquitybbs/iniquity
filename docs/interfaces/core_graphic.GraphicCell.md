@@ -19,7 +19,7 @@ A single cell in the graphic buffer
 
 #### Defined in
 
-[packages/core/src/graphic.ts:50](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/graphic.ts#L50)
+[packages/core/src/graphic.ts:50](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/graphic.ts#L50)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/graphic.ts:49](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/graphic.ts#L49)
+[packages/core/src/graphic.ts:49](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/graphic.ts#L49)

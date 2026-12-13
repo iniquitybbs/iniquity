@@ -33,7 +33,7 @@ iq desktop
 
 #### Defined in
 
-[packages/cli/src/commands/desktop.ts:36](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/desktop.ts#L36)
+[packages/cli/src/commands/desktop.ts:36](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/desktop.ts#L36)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[packages/cli/src/commands/desktop.ts:58](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/desktop.ts#L58)
+[packages/cli/src/commands/desktop.ts:58](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/desktop.ts#L58)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[packages/cli/src/commands/desktop.ts:37](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/desktop.ts#L37)
+[packages/cli/src/commands/desktop.ts:37](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/desktop.ts#L37)
 
 ## Functions
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[packages/cli/src/commands/desktop.ts:39](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/desktop.ts#L39)
+[packages/cli/src/commands/desktop.ts:39](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/desktop.ts#L39)
 
 ___
 
@@ -87,4 +87,4 @@ ___
 
 #### Defined in
 
-[packages/cli/src/commands/desktop.ts:43](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/desktop.ts#L43)
+[packages/cli/src/commands/desktop.ts:43](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/desktop.ts#L43)

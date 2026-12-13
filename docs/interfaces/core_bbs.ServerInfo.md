@@ -21,7 +21,7 @@ Server info structure
 
 #### Defined in
 
-[packages/core/src/bbs.ts:1209](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L1209)
+[packages/core/src/bbs.ts:1209](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L1209)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/bbs.ts:1208](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L1208)
+[packages/core/src/bbs.ts:1208](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L1208)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/bbs.ts:1211](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L1211)
+[packages/core/src/bbs.ts:1211](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L1211)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/bbs.ts:1210](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L1210)
+[packages/core/src/bbs.ts:1210](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L1210)

@@ -40,4 +40,4 @@ Call after TelnetServer.start() so snack:push and server info are already regist
 
 #### Defined in
 
-[packages/cli/src/lib/ws-bbs-server.ts:95](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/ws-bbs-server.ts#L95)
+[packages/cli/src/lib/ws-bbs-server.ts:90](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/lib/ws-bbs-server.ts#L90)

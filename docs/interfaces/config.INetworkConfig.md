@@ -22,7 +22,7 @@ Network configuration
 
 #### Defined in
 
-[packages/core/src/config.ts:102](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L102)
+[packages/core/src/config.ts:102](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L102)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:99](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L99)
+[packages/core/src/config.ts:99](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L99)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:98](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L98)
+[packages/core/src/config.ts:98](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L98)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:100](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L100)
+[packages/core/src/config.ts:100](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L100)
 
 ___
 
@@ -62,4 +62,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:101](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L101)
+[packages/core/src/config.ts:101](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L101)

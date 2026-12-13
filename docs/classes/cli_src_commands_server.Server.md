@@ -48,7 +48,7 @@ yargs.CommandModule.command
 
 #### Defined in
 
-[packages/cli/src/commands/server.ts:55](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/server.ts#L55)
+[packages/cli/src/commands/server.ts:55](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/server.ts#L55)
 
 ___
 
@@ -62,7 +62,7 @@ yargs.CommandModule.describe
 
 #### Defined in
 
-[packages/cli/src/commands/server.ts:56](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/server.ts#L56)
+[packages/cli/src/commands/server.ts:56](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/server.ts#L56)
 
 ## Methods
 
@@ -86,7 +86,7 @@ yargs.CommandModule.builder
 
 #### Defined in
 
-[packages/cli/src/commands/server.ts:59](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/server.ts#L59)
+[packages/cli/src/commands/server.ts:59](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/server.ts#L59)
 
 ___
 
@@ -110,4 +110,4 @@ yargs.CommandModule.handler
 
 #### Defined in
 
-[packages/cli/src/commands/server.ts:101](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/server.ts#L101)
+[packages/cli/src/commands/server.ts:100](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/server.ts#L100)

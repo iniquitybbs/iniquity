@@ -42,4 +42,4 @@ https://www.monterail.com/blog/2016/how-to-build-a-reactive-engine-in-javascript
 
 #### Defined in
 
-[packages/core/src/reactor.ts:53](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/reactor.ts#L53)
+[packages/core/src/reactor.ts:53](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/reactor.ts#L53)

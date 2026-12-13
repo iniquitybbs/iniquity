@@ -19,7 +19,7 @@ Font dimensions
 
 #### Defined in
 
-[packages/core/src/cterm.ts:94](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/cterm.ts#L94)
+[packages/core/src/cterm.ts:94](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/cterm.ts#L94)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/cterm.ts:93](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/cterm.ts#L93)
+[packages/core/src/cterm.ts:93](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/cterm.ts#L93)

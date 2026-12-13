@@ -22,7 +22,7 @@ Clear screen before display
 
 #### Defined in
 
-[packages/core/src/bbs.ts:183](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L183)
+[packages/core/src/bbs.ts:183](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L183)
 
 ___
 
@@ -34,7 +34,7 @@ Lines per page for pagination
 
 #### Defined in
 
-[packages/core/src/bbs.ts:181](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L181)
+[packages/core/src/bbs.ts:181](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L181)
 
 ___
 
@@ -46,4 +46,4 @@ Pause after display
 
 #### Defined in
 
-[packages/core/src/bbs.ts:185](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L185)
+[packages/core/src/bbs.ts:185](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L185)

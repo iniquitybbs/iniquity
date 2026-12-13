@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[packages/core/src/decorators.ts:32](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators.ts#L32)
+[packages/core/src/decorators.ts:32](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/decorators.ts#L32)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/decorators.ts:30](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators.ts#L30)
+[packages/core/src/decorators.ts:30](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/decorators.ts#L30)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/decorators.ts:31](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators.ts#L31)
+[packages/core/src/decorators.ts:31](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/decorators.ts#L31)

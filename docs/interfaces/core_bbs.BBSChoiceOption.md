@@ -22,7 +22,7 @@ Optional description shown below the label
 
 #### Defined in
 
-[packages/core/src/bbs.ts:173](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L173)
+[packages/core/src/bbs.ts:173](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L173)
 
 ___
 
@@ -34,7 +34,7 @@ Hotkey for this choice
 
 #### Defined in
 
-[packages/core/src/bbs.ts:169](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L169)
+[packages/core/src/bbs.ts:169](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L169)
 
 ___
 
@@ -46,4 +46,4 @@ Display label
 
 #### Defined in
 
-[packages/core/src/bbs.ts:171](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/bbs.ts#L171)
+[packages/core/src/bbs.ts:171](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/bbs.ts#L171)

@@ -26,7 +26,7 @@ Security configuration
 
 #### Defined in
 
-[packages/core/src/config.ts:89](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L89)
+[packages/core/src/config.ts:89](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L89)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:84](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L84)
+[packages/core/src/config.ts:84](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L84)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:90](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L90)
+[packages/core/src/config.ts:90](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L90)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:91](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L91)
+[packages/core/src/config.ts:91](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L91)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:83](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L83)
+[packages/core/src/config.ts:83](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L83)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:85](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L85)
+[packages/core/src/config.ts:85](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L85)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:86](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L86)
+[packages/core/src/config.ts:86](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L86)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:87](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L87)
+[packages/core/src/config.ts:87](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L87)
 
 ___
 
@@ -106,4 +106,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/config.ts:88](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/config.ts#L88)
+[packages/core/src/config.ts:88](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/config.ts#L88)

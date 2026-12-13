@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[packages/cli/src/commands/server.ts:223](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/server.ts#L223)
+[packages/cli/src/commands/server.ts:221](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/cli/src/commands/server.ts#L221)

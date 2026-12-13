@@ -19,7 +19,7 @@ Computed property definition
 
 #### Defined in
 
-[packages/core/src/reactor.ts:32](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/reactor.ts#L32)
+[packages/core/src/reactor.ts:32](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/reactor.ts#L32)
 
 ___
 
@@ -37,4 +37,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/reactor.ts:31](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/reactor.ts#L31)
+[packages/core/src/reactor.ts:31](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/reactor.ts#L31)

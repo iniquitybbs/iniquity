@@ -30,7 +30,7 @@ Chainable functions returned by artwork render
 
 #### Defined in
 
-[packages/core/src/artwork.ts:397](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/artwork.ts#L397)
+[packages/core/src/artwork.ts:397](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/artwork.ts#L397)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[packages/core/src/artwork.ts:396](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/artwork.ts#L396)
+[packages/core/src/artwork.ts:396](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/artwork.ts#L396)
 
 ___
 
@@ -65,4 +65,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/artwork.ts:395](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/artwork.ts#L395)
+[packages/core/src/artwork.ts:395](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/artwork.ts#L395)

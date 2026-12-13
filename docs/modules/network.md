@@ -36,7 +36,7 @@ Network connectivity, FidoNet, and inter-BBS communication
 
 #### Defined in
 
-[packages/core/src/network.ts:329](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/network.ts#L329)
+[packages/core/src/network.ts:329](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/network.ts#L329)
 
 ___
 
@@ -56,4 +56,4 @@ ___
 
 #### Defined in
 
-[packages/core/src/network.ts:336](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/network.ts#L336)
+[packages/core/src/network.ts:336](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/network.ts#L336)

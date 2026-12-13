@@ -54,7 +54,7 @@ User class for managing individual users
 
 #### Defined in
 
-[packages/core/src/user.ts:393](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L393)
+[packages/core/src/user.ts:393](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L393)
 
 ## Accessors
 
@@ -70,7 +70,7 @@ Get user access level
 
 #### Defined in
 
-[packages/core/src/user.ts:421](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L421)
+[packages/core/src/user.ts:421](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L421)
 
 • `set` **access**(`level`): `void`
 
@@ -88,7 +88,7 @@ Set user access level
 
 #### Defined in
 
-[packages/core/src/user.ts:428](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L428)
+[packages/core/src/user.ts:428](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L428)
 
 ___
 
@@ -104,7 +104,7 @@ Get user email
 
 #### Defined in
 
-[packages/core/src/user.ts:437](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L437)
+[packages/core/src/user.ts:437](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L437)
 
 ___
 
@@ -120,7 +120,7 @@ Get user handle
 
 #### Defined in
 
-[packages/core/src/user.ts:407](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L407)
+[packages/core/src/user.ts:407](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L407)
 
 ___
 
@@ -136,7 +136,7 @@ Get user ID
 
 #### Defined in
 
-[packages/core/src/user.ts:414](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L414)
+[packages/core/src/user.ts:414](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L414)
 
 ___
 
@@ -152,7 +152,7 @@ Get user location
 
 #### Defined in
 
-[packages/core/src/user.ts:451](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L451)
+[packages/core/src/user.ts:451](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L451)
 
 ___
 
@@ -168,7 +168,7 @@ Check if user is currently logged in
 
 #### Defined in
 
-[packages/core/src/user.ts:481](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L481)
+[packages/core/src/user.ts:481](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L481)
 
 ___
 
@@ -184,7 +184,7 @@ Get user real name
 
 #### Defined in
 
-[packages/core/src/user.ts:444](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L444)
+[packages/core/src/user.ts:444](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L444)
 
 ___
 
@@ -200,7 +200,7 @@ Get user statistics
 
 #### Defined in
 
-[packages/core/src/user.ts:458](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L458)
+[packages/core/src/user.ts:458](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L458)
 
 ## Methods
 
@@ -223,7 +223,7 @@ Change password
 
 #### Defined in
 
-[packages/core/src/user.ts:679](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L679)
+[packages/core/src/user.ts:679](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L679)
 
 ___
 
@@ -239,7 +239,7 @@ Delete user
 
 #### Defined in
 
-[packages/core/src/user.ts:587](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L587)
+[packages/core/src/user.ts:587](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L587)
 
 ___
 
@@ -255,7 +255,7 @@ Check if user exists in database
 
 #### Defined in
 
-[packages/core/src/user.ts:474](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L474)
+[packages/core/src/user.ts:474](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L474)
 
 ___
 
@@ -277,7 +277,7 @@ Get custom user property
 
 #### Defined in
 
-[packages/core/src/user.ts:600](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L600)
+[packages/core/src/user.ts:600](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L600)
 
 ___
 
@@ -293,7 +293,7 @@ Get raw user data
 
 #### Defined in
 
-[packages/core/src/user.ts:659](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L659)
+[packages/core/src/user.ts:659](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L659)
 
 ___
 
@@ -315,7 +315,7 @@ Check if user has required access level
 
 #### Defined in
 
-[packages/core/src/user.ts:620](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L620)
+[packages/core/src/user.ts:620](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L620)
 
 ___
 
@@ -331,7 +331,7 @@ Increment post count
 
 #### Defined in
 
-[packages/core/src/user.ts:627](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L627)
+[packages/core/src/user.ts:627](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L627)
 
 ___
 
@@ -353,7 +353,7 @@ Attempt to login
 
 #### Defined in
 
-[packages/core/src/user.ts:503](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L503)
+[packages/core/src/user.ts:503](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L503)
 
 ___
 
@@ -369,7 +369,7 @@ Logout user
 
 #### Defined in
 
-[packages/core/src/user.ts:538](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L538)
+[packages/core/src/user.ts:538](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L538)
 
 ___
 
@@ -391,7 +391,7 @@ Record download
 
 #### Defined in
 
-[packages/core/src/user.ts:648](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L648)
+[packages/core/src/user.ts:648](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L648)
 
 ___
 
@@ -413,7 +413,7 @@ Record upload
 
 #### Defined in
 
-[packages/core/src/user.ts:637](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L637)
+[packages/core/src/user.ts:637](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L637)
 
 ___
 
@@ -435,7 +435,7 @@ Register a new user
 
 #### Defined in
 
-[packages/core/src/user.ts:551](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L551)
+[packages/core/src/user.ts:551](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L551)
 
 ___
 
@@ -457,7 +457,7 @@ Reset password (admin function)
 
 #### Defined in
 
-[packages/core/src/user.ts:690](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L690)
+[packages/core/src/user.ts:690](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L690)
 
 ___
 
@@ -473,7 +473,7 @@ Save user data
 
 #### Defined in
 
-[packages/core/src/user.ts:579](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L579)
+[packages/core/src/user.ts:579](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L579)
 
 ___
 
@@ -496,7 +496,7 @@ Set custom user property
 
 #### Defined in
 
-[packages/core/src/user.ts:607](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L607)
+[packages/core/src/user.ts:607](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L607)
 
 ___
 
@@ -518,4 +518,4 @@ Update user data
 
 #### Defined in
 
-[packages/core/src/user.ts:666](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/user.ts#L666)
+[packages/core/src/user.ts:666](https://github.com/iniquitybbs/iniquity/blob/bde859a/packages/core/src/user.ts#L666)
