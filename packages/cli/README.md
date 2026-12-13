@@ -121,13 +121,33 @@ iq server start [options]
 
 **Options:**
 - `--port <number>` - Telnet port (default: 23)
+- `--host <address>` - Bind host for Telnet and HTTP API (default: `127.0.0.1`). Use `0.0.0.0` only when you intentionally want network exposure.
 - `--program <file>` - BBS program to run (default: iniquity.ts)
 - `--watch` - Auto-reload on file changes (see Development Workflow)
 - `--install` - Install BBS app dependencies before start
 
 **Servers started:**
-- **Telnet** – BBS connections on `--port` (default 23).
-- **HTTP API** – Listens on port **8383** (override with `IQ_API_PORT`). Provides `POST /api/v1/ai` for AI (Ollama) and `GET /api/v1/health`. Set `INIQ_AI_URL` in your BBS if the API is elsewhere.
+- **Telnet** – BBS connections on `--port` (default 23), bound to loopback by default.
+- **HTTP API** – Listens on port **8383** (override with `IQ_API_PORT`), also loopback by default. Provides `POST /api/v1/ai` for AI (Ollama), `GET /api/v1/health`, `/term`, and `/ws`. Set `INIQ_AI_URL` in your BBS if the API is elsewhere.
+
+#### Network & security environment variables
+
+| Variable | Purpose | Default |
+|---|---|---|
+| `IQ_TELNET_HOST` | Telnet bind address (overrides `--host` for Telnet) | `127.0.0.1` |
+| `IQ_API_HOST` | HTTP API bind address (overrides `--host` for API) | `127.0.0.1` |
+| `IQ_API_PORT` | HTTP API port | `8383` |
+| `IQ_API_TOKEN` | Shared secret for `POST /api/v1/ai` (`Authorization: Bearer <token>`). Also used as the default `/ws` token when `IQ_WS_TOKEN` is unset. | _(unset)_ |
+| `IQ_WS_TOKEN` | Optional shared secret for `/ws` (query `?token=` or first auth message) | falls back to `IQ_API_TOKEN` |
+| `IQ_WS_ORIGINS` | Comma-separated Origin allowlist for `/ws` | local `http(s)://127.0.0.1` and `http(s)://localhost` (any port) |
+
+**Auth behavior:**
+- `GET /api/v1/health` is always unauthenticated.
+- When `IQ_API_TOKEN` is set, `POST /api/v1/ai` requires `Authorization: Bearer <token>` (compared with a timing-safe check).
+- When no token is configured and the API is bound outside loopback, `/api/v1/ai` is disabled (`403`).
+- On loopback without a token, `/api/v1/ai` remains available for local development.
+- `/ws` rejects disallowed `Origin` headers, caps inbound frames (`maxPayload` 64 KiB), and requires a token when `IQ_WS_TOKEN` / `IQ_API_TOKEN` is configured.
+- Binding to a non-loopback address logs a clear warning.
 
 **Optional for AI chat:**
 - **Ollama** – For the Euphoria template’s “AI Chat”, run Ollama locally and pull a model: `ollama run gemma3:1b`. The API proxies requests to `http://127.0.0.1:11434` (override with `OLLAMA_HOST`).
@@ -135,7 +155,7 @@ iq server start [options]
 **Examples:**
 
 ```bash
-# Start with defaults (Telnet + API)
+# Start with defaults (Telnet + API on 127.0.0.1)
 iq server start
 
 # Start with hot reload
@@ -143,6 +163,9 @@ iq server start --watch
 
 # Start Telnet on custom port
 iq server start --port 8023
+
+# Expose on all interfaces (requires IQ_API_TOKEN for AI / recommended for /ws)
+IQ_API_TOKEN=secret iq server start --host 0.0.0.0
 
 # Run specific program
 iq server start --program mybbs.ts

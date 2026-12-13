@@ -62,6 +62,11 @@ export class Server implements yargs.CommandModule {
                 default: 23,
                 describe: "Port to listen on for Telnet connections."
             })
+            .options("host", {
+                type: "string",
+                describe:
+                    "Bind host for Telnet and HTTP API (default: 127.0.0.1). Override per-service with IQ_TELNET_HOST / IQ_API_HOST."
+            })
             .options("program", {
                 type: "string",
                 default: "./iniquity.ts",
@@ -159,12 +164,20 @@ export class Server implements yargs.CommandModule {
                     const n = parseInt(raw, 10)
                     return Number.isFinite(n) ? n : 8383
                 })()
+                const cliHost = typeof argv.host === "string" && argv.host.trim() ? argv.host.trim() : undefined
+                // Env vars win over --host so operators can split Telnet vs API binds.
+                const telnetHost = process.env.IQ_TELNET_HOST?.trim() || cliHost
+                const apiHost = process.env.IQ_API_HOST?.trim() || cliHost
                 const bbsRoot = path.dirname(resolvedPath)
-                const httpServer = startApiServer({ port: apiPort, bbsRoot })
-                console.log("[iniquity] AI API base URL: http://localhost:" + apiPort)
+                const httpServer = startApiServer({ port: apiPort, host: apiHost, bbsRoot })
+                const apiInfo = httpServer.address()
+                const apiBoundHost =
+                    apiInfo && typeof apiInfo === "object" ? apiInfo.address : apiHost || "127.0.0.1"
+                console.log(`[iniquity] AI API base URL: http://${apiBoundHost}:${apiPort}`)
 
                 this.telnetServer = new TelnetServer({
                     port,
+                    host: telnetHost,
                     programPath: resolvedPath
                 })
 
