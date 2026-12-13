@@ -59,7 +59,7 @@ Utility decorators for runtime class enhancement
 
 #### Defined in
 
-[core/src/decorators-runtime.ts:31](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/decorators-runtime.ts#L31)
+[packages/core/src/decorators-runtime.ts:31](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators-runtime.ts#L31)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[core/src/decorators-runtime.ts:262](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/decorators-runtime.ts#L262)
+[packages/core/src/decorators-runtime.ts:262](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators-runtime.ts#L262)
 
 ___
 
@@ -134,7 +134,7 @@ ___
 
 #### Defined in
 
-[core/src/decorators-runtime.ts:110](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/decorators-runtime.ts#L110)
+[packages/core/src/decorators-runtime.ts:110](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators-runtime.ts#L110)
 
 ___
 
@@ -172,7 +172,7 @@ ___
 
 #### Defined in
 
-[core/src/decorators-runtime.ts:60](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/decorators-runtime.ts#L60)
+[packages/core/src/decorators-runtime.ts:60](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators-runtime.ts#L60)
 
 ___
 
@@ -212,7 +212,7 @@ ___
 
 #### Defined in
 
-[core/src/decorators-runtime.ts:211](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/decorators-runtime.ts#L211)
+[packages/core/src/decorators-runtime.ts:211](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators-runtime.ts#L211)
 
 ___
 
@@ -244,7 +244,7 @@ ___
 
 #### Defined in
 
-[core/src/decorators-runtime.ts:164](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/decorators-runtime.ts#L164)
+[packages/core/src/decorators-runtime.ts:164](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators-runtime.ts#L164)
 
 ___
 
@@ -282,7 +282,7 @@ ___
 
 #### Defined in
 
-[core/src/decorators-runtime.ts:285](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/decorators-runtime.ts#L285)
+[packages/core/src/decorators-runtime.ts:285](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators-runtime.ts#L285)
 
 ___
 
@@ -320,7 +320,7 @@ ___
 
 #### Defined in
 
-[core/src/decorators-runtime.ts:243](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/decorators-runtime.ts#L243)
+[packages/core/src/decorators-runtime.ts:243](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators-runtime.ts#L243)
 
 ___
 
@@ -352,7 +352,7 @@ ___
 
 #### Defined in
 
-[core/src/decorators-runtime.ts:143](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/decorators-runtime.ts#L143)
+[packages/core/src/decorators-runtime.ts:143](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators-runtime.ts#L143)
 
 ___
 
@@ -390,4 +390,4 @@ ___
 
 #### Defined in
 
-[core/src/decorators-runtime.ts:88](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/decorators-runtime.ts#L88)
+[packages/core/src/decorators-runtime.ts:88](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/decorators-runtime.ts#L88)

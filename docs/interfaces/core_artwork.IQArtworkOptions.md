@@ -19,7 +19,7 @@ Artwork constructor options
 
 #### Defined in
 
-[core/src/artwork.ts:350](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/artwork.ts#L350)
+[packages/core/src/artwork.ts:350](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/artwork.ts#L350)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[core/src/artwork.ts:349](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/artwork.ts#L349)
+[packages/core/src/artwork.ts:349](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/artwork.ts#L349)

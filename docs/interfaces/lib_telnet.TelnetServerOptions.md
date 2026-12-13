@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:37](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L37)
+[packages/cli/src/lib/telnet.ts:39](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/telnet.ts#L39)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:36](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L36)
+[packages/cli/src/lib/telnet.ts:38](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/telnet.ts#L38)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[cli/src/lib/telnet.ts:38](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/telnet.ts#L38)
+[packages/cli/src/lib/telnet.ts:40](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/telnet.ts#L40)

@@ -32,4 +32,4 @@ Windowed content areas with borders and isolated drawing
 
 #### Defined in
 
-[core/src/frame.ts:51](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/frame.ts#L51)
+[packages/core/src/frame.ts:51](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/frame.ts#L51)

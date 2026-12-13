@@ -44,7 +44,7 @@ XBin file signature
 
 #### Defined in
 
-[core/src/xbin.ts:46](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/xbin.ts#L46)
+[packages/core/src/xbin.ts:46](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L46)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[core/src/xbin.ts:47](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/xbin.ts#L47)
+[packages/core/src/xbin.ts:47](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L47)
 
 ___
 
@@ -81,4 +81,4 @@ XBin flag constants
 
 #### Defined in
 
-[core/src/xbin.ts:52](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/xbin.ts#L52)
+[packages/core/src/xbin.ts:52](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/xbin.ts#L52)

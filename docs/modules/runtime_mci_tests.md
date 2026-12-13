@@ -24,4 +24,4 @@ Unit and integration tests for the MCI code system
 
 #### Defined in
 
-[core/src/mci/tests.ts:57](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/mci/tests.ts#L57)
+[packages/core/src/mci/tests.ts:57](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/tests.ts#L57)

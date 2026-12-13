@@ -41,7 +41,7 @@
 
 #### Defined in
 
-[core/src/mci/text-styles.ts:263](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/mci/text-styles.ts#L263)
+[packages/core/src/mci/text-styles.ts:263](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/text-styles.ts#L263)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[core/src/mci/text-styles.ts:286](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/mci/text-styles.ts#L286)
+[packages/core/src/mci/text-styles.ts:286](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/text-styles.ts#L286)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[core/src/mci/text-styles.ts:280](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/mci/text-styles.ts#L280)
+[packages/core/src/mci/text-styles.ts:280](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/text-styles.ts#L280)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[core/src/mci/text-styles.ts:272](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/mci/text-styles.ts#L272)
+[packages/core/src/mci/text-styles.ts:272](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/text-styles.ts#L272)
 
 ___
 
@@ -116,4 +116,4 @@ ___
 
 #### Defined in
 
-[core/src/mci/text-styles.ts:276](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/mci/text-styles.ts#L276)
+[packages/core/src/mci/text-styles.ts:276](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/mci/text-styles.ts#L276)

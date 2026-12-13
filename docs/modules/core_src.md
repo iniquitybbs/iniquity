@@ -131,6 +131,7 @@
 - [Retry](core_src.md#retry)
 - [Runtime](core_src.md#runtime)
 - [SAUCEInfo](core_src.md#sauceinfo)
+- [SCRYPT\_PARAMS](core_src.md#scrypt_params)
 - [Screen](core_src.md#screen)
 - [ScreenBuffer](core_src.md#screenbuffer)
 - [ServerInfo](core_src.md#serverinfo)
@@ -210,6 +211,8 @@
 - [getUserDatabase](core_src.md#getuserdatabase)
 - [gotoxyText](core_src.md#gotoxytext)
 - [hasBlink](core_src.md#hasblink)
+- [hashPassword](core_src.md#hashpassword)
+- [hashPasswordLegacySha256](core_src.md#hashpasswordlegacysha256)
 - [hideCursor](core_src.md#hidecursor)
 - [initGroupDatabase](core_src.md#initgroupdatabase)
 - [initUserDatabase](core_src.md#inituserdatabase)
@@ -269,6 +272,7 @@
 - [truncateText](core_src.md#truncatetext)
 - [upperText](core_src.md#uppertext)
 - [userCodes](core_src.md#usercodes)
+- [verifyPasswordHash](core_src.md#verifypasswordhash)
 - [visibleLength](core_src.md#visiblelength)
 - [zeroPad](core_src.md#zeropad)
 
@@ -1036,6 +1040,12 @@ Re-exports [SAUCEInfo](../interfaces/core_artwork.SAUCEInfo.md)
 
 ___
 
+### SCRYPT\_PARAMS
+
+Re-exports [SCRYPT_PARAMS](user.md#scrypt_params)
+
+___
+
 ### Screen
 
 Re-exports [Screen](core_screen.md#screen)
@@ -1510,6 +1520,18 @@ Re-exports [hasBlink](core_graphic.md#hasblink)
 
 ___
 
+### hashPassword
+
+Re-exports [hashPassword](user.md#hashpassword)
+
+___
+
+### hashPasswordLegacySha256
+
+Re-exports [hashPasswordLegacySha256](user.md#hashpasswordlegacysha256)
+
+___
+
 ### hideCursor
 
 Re-exports [hideCursor](runtime_mci_codes_ctrl_codes.md#hidecursor)
@@ -1861,6 +1883,12 @@ ___
 ### userCodes
 
 Re-exports [userCodes](runtime_mci_codes_at_codes.md#usercodes)
+
+___
+
+### verifyPasswordHash
+
+Re-exports [verifyPasswordHash](user.md#verifypasswordhash)
 
 ___
 

@@ -48,7 +48,7 @@ yargs.CommandModule.command
 
 #### Defined in
 
-[cli/src/commands/server.ts:54](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/commands/server.ts#L54)
+[packages/cli/src/commands/server.ts:55](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/server.ts#L55)
 
 ___
 
@@ -62,13 +62,13 @@ yargs.CommandModule.describe
 
 #### Defined in
 
-[cli/src/commands/server.ts:55](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/commands/server.ts#L55)
+[packages/cli/src/commands/server.ts:56](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/server.ts#L56)
 
 ## Methods
 
 ### builder
 
-▸ **builder**(`yargs`): `Argv`<{ `port`: `number`  } & { `program`: `string`  } & { `install`: `boolean`  } & { `watch`: `boolean`  } & { `start`: `undefined` \| `string`  } & { `stop`: `undefined` \| `string`  } & { `restart`: `undefined` \| `string`  }\>
+▸ **builder**(`yargs`): `Argv`<{ `port`: `number`  } & { `host`: `undefined` \| `string`  } & { `program`: `string`  } & { `install`: `boolean`  } & { `watch`: `boolean`  } & { `start`: `undefined` \| `string`  } & { `stop`: `undefined` \| `string`  } & { `restart`: `undefined` \| `string`  }\>
 
 #### Parameters
 
@@ -78,7 +78,7 @@ yargs.CommandModule.describe
 
 #### Returns
 
-`Argv`<{ `port`: `number`  } & { `program`: `string`  } & { `install`: `boolean`  } & { `watch`: `boolean`  } & { `start`: `undefined` \| `string`  } & { `stop`: `undefined` \| `string`  } & { `restart`: `undefined` \| `string`  }\>
+`Argv`<{ `port`: `number`  } & { `host`: `undefined` \| `string`  } & { `program`: `string`  } & { `install`: `boolean`  } & { `watch`: `boolean`  } & { `start`: `undefined` \| `string`  } & { `stop`: `undefined` \| `string`  } & { `restart`: `undefined` \| `string`  }\>
 
 #### Implementation of
 
@@ -86,7 +86,7 @@ yargs.CommandModule.builder
 
 #### Defined in
 
-[cli/src/commands/server.ts:58](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/commands/server.ts#L58)
+[packages/cli/src/commands/server.ts:59](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/server.ts#L59)
 
 ___
 
@@ -110,4 +110,4 @@ yargs.CommandModule.handler
 
 #### Defined in
 
-[cli/src/commands/server.ts:95](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/commands/server.ts#L95)
+[packages/cli/src/commands/server.ts:101](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/server.ts#L101)

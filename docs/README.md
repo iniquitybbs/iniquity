@@ -4,6 +4,7 @@ This is the re-imagining of the iconic Iniquity Bulletin Board Software.
 
 ![Alt text](https://github.com/iniquitybbs/iniquity/raw/master/packages/core/src/assets/5m-iniquity3a.png?raw=true "Iniquity 3")
 
+[![CI](https://github.com/iniquitybbs/iniquity/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/iniquitybbs/iniquity/actions/workflows/ci.yml)
 [![Release](https://github.com/iniquitybbs/iniquity/actions/workflows/release.yml/badge.svg?branch=master)](https://github.com/iniquitybbs/iniquity/actions/workflows/release.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=iniquitybbs_iniquity&metric=alert_status)](https://sonarcloud.io/dashboard?id=iniquitybbs_iniquity)
 [![lerna](https://img.shields.io/badge/maintained%20with-lerna-cc00ff.svg)](https://lerna.js.org/)
@@ -41,6 +42,8 @@ iq server --watch
 ```
 
 Connect with SyncTERM or any telnet client to `localhost` on port **2323** (default). Use `--port 23` (or `IQ_PORT=23`) if you need the traditional telnet port and have permission to bind it.
+
+By default the Telnet server and HTTP API bind to **`127.0.0.1`** (loopback). Use `--host 0.0.0.0` (or `IQ_TELNET_HOST` / `IQ_API_HOST`) only when you intentionally need network exposure. Optional shared secrets: `IQ_API_TOKEN` for `POST /api/v1/ai`, and `IQ_WS_TOKEN` / `IQ_API_TOKEN` for `/ws`. See [packages/cli/README.md](packages/cli/README.md) for the full security table.
 
 ## Getting started guide
 
@@ -168,7 +171,13 @@ iq init
 iq server start
 ```
 
-Connect with SyncTERM or `iq term` to `localhost:2323`.
+Connect with SyncTERM or `iq term` to `127.0.0.1:2323` (loopback by default).
+
+Generate API docs (TypeDoc) after a build:
+
+```shell
+npm run docs
+```
 
 ## Discord
 

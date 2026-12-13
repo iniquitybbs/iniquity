@@ -294,6 +294,8 @@ events.emit('custom:event', { data: 'value' })
 import { IQUser, UserAccessLevel } from "@iniquitybbs/core"
 
 const user = new IQUser({ handle: 'SysOp' })
+// Passwords use salted scrypt (`scrypt$...`). Legacy unsalted SHA-256 hashes
+// still verify and are upgraded on successful login.
 if (user.exists() && user.login(password)) {
     console.log(user.stats.totalCalls)
 }

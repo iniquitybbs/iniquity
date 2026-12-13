@@ -48,7 +48,7 @@ yargs.CommandModule.command
 
 #### Defined in
 
-[cli/src/commands/init.ts:50](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/commands/init.ts#L50)
+[packages/cli/src/commands/init.ts:123](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/init.ts#L123)
 
 ___
 
@@ -62,13 +62,13 @@ yargs.CommandModule.describe
 
 #### Defined in
 
-[cli/src/commands/init.ts:51](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/commands/init.ts#L51)
+[packages/cli/src/commands/init.ts:124](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/init.ts#L124)
 
 ## Methods
 
 ### builder
 
-▸ **builder**(`yargs`): `Argv`<{ `name`: `string`  } & { `template`: `string`  } & { `theme`: `string`  }\>
+▸ **builder**(`yargs`): `Argv`<{ `name`: `string`  } & { `template`: `string`  } & { `theme`: `string`  } & { `skip-install`: `boolean`  }\>
 
 #### Parameters
 
@@ -78,7 +78,7 @@ yargs.CommandModule.describe
 
 #### Returns
 
-`Argv`<{ `name`: `string`  } & { `template`: `string`  } & { `theme`: `string`  }\>
+`Argv`<{ `name`: `string`  } & { `template`: `string`  } & { `theme`: `string`  } & { `skip-install`: `boolean`  }\>
 
 #### Implementation of
 
@@ -86,13 +86,13 @@ yargs.CommandModule.builder
 
 #### Defined in
 
-[cli/src/commands/init.ts:53](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/commands/init.ts#L53)
+[packages/cli/src/commands/init.ts:126](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/init.ts#L126)
 
 ___
 
 ### handler
 
-▸ **handler**(`argv`): `void`
+▸ **handler**(`argv`): `Promise`<`void`\>
 
 #### Parameters
 
@@ -102,7 +102,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<`void`\>
 
 #### Implementation of
 
@@ -110,4 +110,4 @@ yargs.CommandModule.handler
 
 #### Defined in
 
-[cli/src/commands/init.ts:77](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/commands/init.ts#L77)
+[packages/cli/src/commands/init.ts:157](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/commands/init.ts#L157)

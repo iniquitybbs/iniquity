@@ -21,7 +21,7 @@ Group options for creating groups
 
 #### Defined in
 
-[core/src/group.ts:81](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/group.ts#L81)
+[packages/core/src/group.ts:81](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L81)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[core/src/group.ts:80](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/group.ts#L80)
+[packages/core/src/group.ts:80](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L80)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[core/src/group.ts:79](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/group.ts#L79)
+[packages/core/src/group.ts:79](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L79)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[core/src/group.ts:82](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/group.ts#L82)
+[packages/core/src/group.ts:82](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/group.ts#L82)

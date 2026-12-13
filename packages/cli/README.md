@@ -352,8 +352,11 @@ See [Euphoria template](../templates/src/euphoria) for a complete example with:
 ### Exports
 
 ```typescript
-// Server
+// Server / networking
 export { TelnetServer } from './lib/telnet'
+export { startApiServer } from './lib/api-server'
+export { attachWebSocketServer } from './lib/ws-bbs-server'
+export { DEFAULT_TELNET_PORT, DEFAULT_API_PORT, DEFAULT_BIND_HOST } from './lib'
 
 // Session
 export { Session } from './lib/session'
@@ -371,9 +374,10 @@ export { Runtime, setGlobalRuntime, getGlobalRuntime } from '@iniquitybbs/core'
 
 ## Requirements
 
-- **Node.js**: v22 or higher (Node 26 LTS recommended)
+- **Node.js**: v22 or higher (Node 26 LTS recommended; see repo `.nvmrc`)
 - **OS**: macOS, Linux, Windows (with WSL)
 - **Terminal**: SyncTerm, NetRunner, xterm, or any ANSI-capable terminal
+- **Defaults**: Telnet port `2323`, HTTP API port `8383`, bind host `127.0.0.1`
 
 ---
 

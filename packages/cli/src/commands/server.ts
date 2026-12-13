@@ -65,8 +65,7 @@ export class Server implements yargs.CommandModule {
             })
             .options("host", {
                 type: "string",
-                describe:
-                    "Bind host for Telnet and HTTP API (default: 127.0.0.1). Override per-service with IQ_TELNET_HOST / IQ_API_HOST."
+                describe: "Bind host for Telnet and HTTP API (default: 127.0.0.1). Override per-service with IQ_TELNET_HOST / IQ_API_HOST."
             })
             .options("program", {
                 type: "string",
@@ -167,8 +166,7 @@ export class Server implements yargs.CommandModule {
                 const bbsRoot = path.dirname(resolvedPath)
                 const httpServer = startApiServer({ port: apiPort, host: apiHost, bbsRoot })
                 const apiInfo = httpServer.address()
-                const apiBoundHost =
-                    apiInfo && typeof apiInfo === "object" ? apiInfo.address : apiHost || "127.0.0.1"
+                const apiBoundHost = apiInfo && typeof apiInfo === "object" ? apiInfo.address : apiHost || "127.0.0.1"
                 console.log(`[iniquity] AI API base URL: http://${apiBoundHost}:${apiPort}`)
 
                 this.telnetServer = new TelnetServer({

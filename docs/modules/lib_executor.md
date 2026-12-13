@@ -34,7 +34,7 @@ Execute code string directly (for testing)
 
 #### Defined in
 
-[cli/src/lib/executor.ts:169](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/executor.ts#L169)
+[packages/cli/src/lib/executor.ts:169](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/executor.ts#L169)
 
 ___
 
@@ -58,4 +58,4 @@ Execute a BBS program
 
 #### Defined in
 
-[cli/src/lib/executor.ts:36](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/cli/src/lib/executor.ts#L36)
+[packages/cli/src/lib/executor.ts:36](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/cli/src/lib/executor.ts#L36)

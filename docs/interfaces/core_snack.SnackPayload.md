@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[core/src/snack.ts:35](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/snack.ts#L35)
+[packages/core/src/snack.ts:35](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/snack.ts#L35)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[core/src/snack.ts:36](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/snack.ts#L36)
+[packages/core/src/snack.ts:36](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/snack.ts#L36)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[core/src/snack.ts:34](https://github.com/iniquitybbs/iniquity/blob/27c3858/packages/core/src/snack.ts#L34)
+[packages/core/src/snack.ts:34](https://github.com/iniquitybbs/iniquity/blob/e17c6a4/packages/core/src/snack.ts#L34)

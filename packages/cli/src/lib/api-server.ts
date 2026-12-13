@@ -30,13 +30,7 @@ import * as fs from "fs"
 import Koa = require("koa")
 import { TERM_WIDTH, TERM_HEIGHT } from "@iniquitybbs/core"
 import bodyParser from "koa-bodyparser"
-import {
-    isLoopbackHost,
-    parseBearerToken,
-    resolveBindHost,
-    timingSafeEqualString,
-    warnIfNonLoopback
-} from "./security"
+import { isLoopbackHost, parseBearerToken, resolveBindHost, timingSafeEqualString, warnIfNonLoopback } from "./security"
 
 type KoaCtx = Parameters<Parameters<Koa["use"]>[0]>[0]
 
@@ -264,8 +258,7 @@ export function startApiServer(options: ApiServerOptions = {}): http.Server {
     const host = resolveBindHost(options.host, process.env.IQ_API_HOST)
     const bbsRoot = options.bbsRoot ?? process.cwd()
     const iniquityVersion = getIniquityVersion()
-    const configuredToken =
-        options.apiToken !== undefined ? options.apiToken : process.env.IQ_API_TOKEN?.trim() || null
+    const configuredToken = options.apiToken !== undefined ? options.apiToken : process.env.IQ_API_TOKEN?.trim() || null
     const loopback = isLoopbackHost(host)
     const aiEnabled = Boolean(configuredToken) || loopback
 
@@ -284,9 +277,7 @@ export function startApiServer(options: ApiServerOptions = {}): http.Server {
         if (
             xtermDir &&
             ctx.method === "GET" &&
-            (ctx.path === "/term-assets/xterm.min.js" ||
-                ctx.path === "/term-assets/xterm.js" ||
-                ctx.path === "/term-assets/xterm.css")
+            (ctx.path === "/term-assets/xterm.min.js" || ctx.path === "/term-assets/xterm.js" || ctx.path === "/term-assets/xterm.css")
         ) {
             const filePath = getXtermAssetPath(xtermDir, ctx.path)
             if (filePath) {
@@ -298,8 +289,7 @@ export function startApiServer(options: ApiServerOptions = {}): http.Server {
 
         if (ctx.path === "/term" && ctx.method === "GET") {
             const requestHost = ctx.request.headers.host ?? "localhost:8383"
-            const protocol =
-                ctx.request.secure || ctx.request.headers["x-forwarded-proto"] === "https" ? "wss" : "ws"
+            const protocol = ctx.request.secure || ctx.request.headers["x-forwarded-proto"] === "https" ? "wss" : "ws"
             const wsUrl = `${protocol}://${requestHost}/ws`
             ctx.type = "text/html"
             ctx.body = getXtermPath() ? getTermPageHtml(wsUrl) : getTermPageHtmlFallback(wsUrl)
@@ -343,12 +333,8 @@ export function startApiServer(options: ApiServerOptions = {}): http.Server {
             return
         }
 
-        const bbsName =
-            typeof body.bbsName === "string" && body.bbsName.trim() ? body.bbsName.trim() : getBbsName(bbsRoot)
-        const bbsVersion =
-            typeof body.bbsVersion === "string" && body.bbsVersion.trim()
-                ? body.bbsVersion.trim()
-                : getBbsVersion(bbsRoot)
+        const bbsName = typeof body.bbsName === "string" && body.bbsName.trim() ? body.bbsName.trim() : getBbsName(bbsRoot)
+        const bbsVersion = typeof body.bbsVersion === "string" && body.bbsVersion.trim() ? body.bbsVersion.trim() : getBbsVersion(bbsRoot)
         const system = buildSystemPrompt(bbsName, bbsVersion, iniquityVersion)
 
         const model = body.model || DEFAULT_MODEL
@@ -383,8 +369,8 @@ export function startApiServer(options: ApiServerOptions = {}): http.Server {
         const authNote = configuredToken
             ? " (Bearer token required for /api/v1/ai)"
             : loopback
-              ? " (loopback: /api/v1/ai open without token)"
-              : " (AI endpoint disabled until IQ_API_TOKEN is set)"
+            ? " (loopback: /api/v1/ai open without token)"
+            : " (AI endpoint disabled until IQ_API_TOKEN is set)"
         console.log(`AI API listening on http://${host}:${port} (POST /api/v1/ai)${authNote}`)
     })
 
