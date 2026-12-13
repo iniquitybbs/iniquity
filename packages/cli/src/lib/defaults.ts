@@ -19,7 +19,7 @@ export function resolveTelnetPort(argvPort?: number | null): number {
 
     const raw = process.env.IQ_PORT
     if (raw !== undefined && raw !== "") {
-        const n = parseInt(raw, 10)
+        const n = Number.parseInt(raw, 10)
         if (Number.isFinite(n) && n > 0) return n
     }
 
@@ -33,6 +33,6 @@ export function resolveTelnetPort(argvPort?: number | null): number {
 export function resolveApiPort(): number {
     const raw = process.env.IQ_API_PORT
     if (raw === undefined || raw === "") return DEFAULT_API_PORT
-    const n = parseInt(raw, 10)
+    const n = Number.parseInt(raw, 10)
     return Number.isFinite(n) && n > 0 ? n : DEFAULT_API_PORT
 }

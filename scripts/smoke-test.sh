@@ -53,9 +53,9 @@ echo "smoke-test: workdir=$WORKDIR telnet=$TELNET_PORT api=$API_PORT"
 
 cd "$WORKDIR"
 node "$IQ_BIN" init --template "$TEMPLATE"
-test -f "$WORKDIR/iniquity.ts"
-test -f "$WORKDIR/package.json"
-test -d "$WORKDIR/assets"
+[[ -f "$WORKDIR/iniquity.ts" ]]
+[[ -f "$WORKDIR/package.json" ]]
+[[ -d "$WORKDIR/assets" ]]
 
 export IQ_API_PORT="$API_PORT"
 node "$IQ_BIN" server start --port "$TELNET_PORT" --program "$WORKDIR/iniquity.ts" \

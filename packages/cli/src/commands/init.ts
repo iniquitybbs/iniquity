@@ -38,7 +38,7 @@ import yargs from "yargs"
 import path from "path"
 import fs from "fs"
 import { exec } from "child_process"
-import { promisify } from "util"
+import { promisify } from "node:util"
 
 const execAsync = promisify(exec)
 
@@ -63,9 +63,11 @@ export function resolveTemplateDir(templateName: string): string {
     }
 
     // Built CLI: packages/cli/dist/src/commands -> packages/templates/src/<name>
-    candidates.push(path.resolve(__dirname, "..", "..", "..", "..", "templates", "src", templateName))
     // Source / tsx: packages/cli/src/commands -> packages/templates/src/<name>
-    candidates.push(path.resolve(__dirname, "..", "..", "..", "templates", "src", templateName))
+    candidates.push(
+        path.resolve(__dirname, "..", "..", "..", "..", "templates", "src", templateName),
+        path.resolve(__dirname, "..", "..", "..", "templates", "src", templateName)
+    )
 
     for (const candidate of candidates)
         if (fs.existsSync(path.join(candidate, "iniquity.ts")) || fs.existsSync(path.join(candidate, "package.json"))) return candidate
