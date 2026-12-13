@@ -4,6 +4,9 @@
     "description": "IQ term Desktop — Electron app for Iniquity BBS.",
     "author": "ispyhumanfly <ispyhumanfly@gmail.com>",
     "license": "MIT",
+    "engines": {
+        "node": ">=22"
+    },
     "main": "dist/main.js",
     "publishConfig": {
         "access": "public"
@@ -17,7 +20,7 @@
         "dev": "npm run build && electron ."
     },
     "devDependencies": {
-        "@types/node": "^18.18.4",
+        "@types/node": "^25.3.5",
         "electron": "^39.8.5",
         "typescript": "^4.9.3"
     },

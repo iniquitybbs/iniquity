@@ -283,7 +283,7 @@ Created by `iq init`:
 
 ```
 .iniquity/
-├── .nvmrc              # Node version (v18+)
+├── .nvmrc              # Node version (Node 26 LTS)
 ├── package.json        # Dependencies (@iniquitybbs/core)
 └── tsconfig.json       # TypeScript config
 ```
@@ -347,7 +347,7 @@ export { Runtime, setGlobalRuntime, getGlobalRuntime } from '@iniquitybbs/core'
 
 ## Requirements
 
-- **Node.js**: v18 or higher
+- **Node.js**: v22 or higher (Node 26 LTS recommended)
 - **OS**: macOS, Linux, Windows (with WSL)
 - **Terminal**: SyncTerm, NetRunner, xterm, or any ANSI-capable terminal
 

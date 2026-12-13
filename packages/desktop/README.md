@@ -12,7 +12,7 @@ Run IQ Desktop to get a window that loads the BBS term page. If the server isnâ€
 
 ### Prerequisites
 
-- Node 18+
+- Node 22+ (Node 26 LTS recommended)
 - Iniquity CLI and server (same repo). From repo root: `npx lerna run build`.
 
 ### Run from repo root

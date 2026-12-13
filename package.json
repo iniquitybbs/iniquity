@@ -5,6 +5,9 @@
   "workspaces": [
     "packages/*"
   ],
+  "engines": {
+    "node": ">=22"
+  },
     "scripts": {
         "build": "npx lerna run build && npx typedoc --theme default ./packages",
         "desktop": "cd packages/desktop && npm run build && npm run start",

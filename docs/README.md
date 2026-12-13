@@ -103,7 +103,7 @@ As of today, Iniquity 3 is a thoughtful fusion of **Iniquity**, **Synchronet**, 
 
 ## Development environment
 
-- **Node.js** (v18+) and **npm** — required. Iniquity runs on Node.
+- **Node.js** (v22+, Node 26 LTS recommended; see `.nvmrc`) and **npm** — required. Iniquity runs on Node.
 - **macOS / Windows / Linux** — supported.
 - **Visual Studio Code** (recommended) — the repo works well with VS Code.
 - **Moebius** (recommended) — for editing ANSI/ASCII/PETSCII/AMIGA artwork.
