@@ -25,7 +25,17 @@ dz      .   .:'¸'     .        .   $$$$'     .        .       `¸$$$$y.     `$$
 */
 
 import { Socket } from "net"
-import { ANSI, MCIProcessor, MCIProcessorOptions, MCIContext, IQOutput, ControlCodeAction, cp437ToUtf8, TERM_WIDTH, TERM_HEIGHT } from "@iniquitybbs/core"
+import {
+    ANSI,
+    MCIProcessor,
+    MCIProcessorOptions,
+    MCIContext,
+    IQOutput,
+    ControlCodeAction,
+    cp437ToUtf8,
+    TERM_WIDTH,
+    TERM_HEIGHT
+} from "@iniquitybbs/core"
 
 export type TerminalEncoding = "cp437" | "utf8"
 

@@ -19,6 +19,7 @@ cache/*
 logs/*
 .vscode/*
 node_modules/*
+**/dist/**
 platforms/*
 hooks/*
 .DS_Store

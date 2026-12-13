@@ -1,39 +1,79 @@
 name: Release
+
 on:
     push:
         branches:
             - master
+
+concurrency:
+    group: release-${{ github.ref }}
+    cancel-in-progress: false
+
 jobs:
-    release:
-        name: Release
+    verify:
+        name: Build & smoke before publish
         runs-on: ubuntu-latest
         strategy:
+            fail-fast: true
             matrix:
-                node-version: [16]
+                node-version: [22]
         steps:
-            - uses: actions/checkout@v2
-              # https://raulmelo.dev/til/when-publishing-npm-packages-with-lerna-through-gh-actions-we-need-more-params-to-checkout
-              with:
-                  fetch-depth: "0"
-            - name: Use Node.js ${{ matrix.node-version }}
-              uses: actions/setup-node@v2
+            - name: Checkout
+              uses: actions/checkout@v4
+
+            - name: Setup Node.js ${{ matrix.node-version }}
+              uses: actions/setup-node@v4
               with:
                   node-version: ${{ matrix.node-version }}
+                  cache: npm
+
+            - name: Install dependencies
+              run: npm ci
+
+            - name: Build workspaces
+              run: npx lerna run build
+
+            - name: Lint (prettier)
+              run: npm run lint:check
+
+            - name: Lint (eslint)
+              continue-on-error: true
+              run: npm run lint:eslint
+
+            - name: README quickstart smoke test
+              run: bash scripts/smoke-test.sh
+
+    release:
+        name: Publish canary
+        needs: verify
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v4
+              with:
+                  fetch-depth: "0"
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: 22
+                  cache: npm
+                  registry-url: https://registry.npmjs.org
+
             - name: Git Identity
               run: |
                   git config --global user.name 'github-actions[bot]'
                   git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-                  echo '//registry.npmjs.org/:_authToken=${NPM_TOKEN}' > .npmrc
+
+            - name: Install dependencies
+              run: npm ci
+
+            - name: Build workspaces
+              run: npx lerna run build
+
+            - name: Publish canary
+              run: npx lerna publish --canary --yes
               env:
-                  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-                  NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
-            - name: Release
-              run: |
-                  npm i -g npm@7
-                  npm i -g lerna
-                  npm ci
-                  lerna run build
-                  lerna publish --canary --yes
-              env:
+                  NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
                   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
                   NPM_TOKEN: ${{ secrets.NPM_TOKEN }}

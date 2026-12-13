@@ -80,11 +80,7 @@ Keep responses concise and appropriate for a terminal BBS environment. Help call
 }
 
 function escapeHtml(s: string): string {
-    return s
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
+    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
 }
 
 /** Resolve xterm package root. Tries require.resolve then path relative to CLI package. */
@@ -92,8 +88,7 @@ function getXtermPath(): string | null {
     try {
         const p = require.resolve("xterm/package.json")
         const dir = path.dirname(p)
-        if (fs.existsSync(path.join(dir, "lib", "xterm.js")) || fs.existsSync(path.join(dir, "lib", "xterm.min.js")))
-            return dir
+        if (fs.existsSync(path.join(dir, "lib", "xterm.js")) || fs.existsSync(path.join(dir, "lib", "xterm.min.js"))) return dir
     } catch {
         const cliRoot = path.resolve(__dirname, "..", "..", "..")
         const candidate = path.join(cliRoot, "node_modules", "xterm")
@@ -273,7 +268,11 @@ export function startApiServer(options: ApiServerOptions = {}): http.Server {
         }
 
         const xtermDir = getXtermPath()
-        if (xtermDir && ctx.method === "GET" && (ctx.path === "/term-assets/xterm.min.js" || ctx.path === "/term-assets/xterm.js" || ctx.path === "/term-assets/xterm.css")) {
+        if (
+            xtermDir &&
+            ctx.method === "GET" &&
+            (ctx.path === "/term-assets/xterm.min.js" || ctx.path === "/term-assets/xterm.js" || ctx.path === "/term-assets/xterm.css")
+        ) {
             const filePath = getXtermAssetPath(xtermDir, ctx.path)
             if (filePath) {
                 ctx.type = ctx.path.endsWith(".css") ? "text/css" : "application/javascript"
@@ -284,7 +283,7 @@ export function startApiServer(options: ApiServerOptions = {}): http.Server {
 
         if (ctx.path === "/term" && ctx.method === "GET") {
             const requestHost = ctx.request.headers.host ?? "localhost:8383"
-            const protocol = ctx.request.secure || (ctx.request.headers["x-forwarded-proto"] === "https") ? "wss" : "ws"
+            const protocol = ctx.request.secure || ctx.request.headers["x-forwarded-proto"] === "https" ? "wss" : "ws"
             const wsUrl = `${protocol}://${requestHost}/ws`
             ctx.type = "text/html"
             ctx.body = getXtermPath() ? getTermPageHtml(wsUrl) : getTermPageHtmlFallback(wsUrl)
@@ -311,8 +310,7 @@ export function startApiServer(options: ApiServerOptions = {}): http.Server {
         }
 
         const bbsName = typeof body.bbsName === "string" && body.bbsName.trim() ? body.bbsName.trim() : getBbsName(bbsRoot)
-        const bbsVersion =
-            typeof body.bbsVersion === "string" && body.bbsVersion.trim() ? body.bbsVersion.trim() : getBbsVersion(bbsRoot)
+        const bbsVersion = typeof body.bbsVersion === "string" && body.bbsVersion.trim() ? body.bbsVersion.trim() : getBbsVersion(bbsRoot)
         const system = buildSystemPrompt(bbsName, bbsVersion, iniquityVersion)
 
         const model = body.model || DEFAULT_MODEL

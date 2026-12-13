@@ -101,7 +101,7 @@ async function executeWithTsx(filePath: string, runtime: Runtime, session: Sessi
     // The template's package.json must depend on a version that includes the APIs you use (e.g. setGlobalHotkey).
     const coreModulePath = require.resolve("@iniquitybbs/core", { paths: [programDir] })
     const { bbs, setGlobalRuntime } = require(coreModulePath)
-    
+
     // Set the global runtime on the user's core instance
     setGlobalRuntime(runtime)
 
